@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T17:34+00:00",
+"updated": "2026-11-29T18:48+00:00",
 "sales": [
 {
 "date": "2026-09-28",
@@ -4916,7 +4916,7 @@
 "date": "2026-11-27",
 "item": "Daily staff wages",
 "category": "Staff",
-"amount": 5800,
+"amount": 5000,
 "period": "current"
 },
 {
@@ -8003,6 +8003,18 @@
 "amount": 3900,
 "reason": "Insufficient operating cash",
 "notes": "Salary balance noted at the bottom of GKU's 25 Nov closing sheet. Could not be paid because sales and operating cash were short."
+},
+{
+"payable_id": "SAL-001",
+"date": "2026-11-27",
+"category": "Staff Salary Payable",
+"type": "Paid",
+"amount": 800,
+"reason": "",
+"notes": "Part of the 5800 wages paid on 27 Nov",
+"null": [
+" reclassified against the 25 Nov balance (reconfirmed with GKU). Not a new expense or extra cash movement."
+]
 }
 ],
 "staff_payables": [
@@ -8014,13 +8026,13 @@
 "amount": 3900,
 "reason": "Insufficient operating cash",
 "notes": "Salary balance noted at the bottom of GKU's 25 Nov closing sheet. Could not be paid because sales and operating cash were short.",
-"settled": 0,
-"outstanding": 3900,
-"last_paid": "",
-"status": "Unpaid / Pending"
+"settled": 800,
+"outstanding": 3100,
+"last_paid": "2026-11-27",
+"status": "Part paid"
 }
 ],
-"staff_due": 3900,
+"staff_due": 3100,
 "open_items": [
 {
 "date": "2026-11-25",
@@ -8424,7 +8436,7 @@
 "owner_cash": "10000",
 "closing_cash": "7329",
 "staff_count": "8",
-"staff_wages": "5800",
+"staff_wages": "5000",
 "shop_rent": "800",
 "gku_salary": "350",
 "room_rent": "535",
@@ -8435,12 +8447,12 @@
 "due_total": "-635",
 "grand_due": "46169",
 "checked_by_gku": "",
-"notes": "Opening corrected to 3924 (26 Nov corrected closing); sheet showed opening 3974 and closing 7379. Owner additional cash 10000 = ADV-005. Room rent 535 in the electricity box. Cash sales blank.",
+"notes": "Opening corrected to 3924 (26 Nov corrected closing); sheet showed opening 3974 and closing 7379. Owner additional cash 10000 = ADV-005. Room rent 535 in the electricity box. Cash sales blank. Wages paid 5800 = 5000 for the day + 800 against SAL-001 (25 Nov salary payable), reconfirmed with GKU.",
 "into_till": 0,
 "wage_due_added": 0,
-"wage_due_paid": 0,
-"wage_due": 3900,
-"staff_paid": 7485,
+"wage_due_paid": 800,
+"wage_due": 3100,
+"staff_paid": 6685,
 "due_paid": 5360,
 "grand_calc": 46169,
 "closing_calc": 7329,
