@@ -1,3 +1,4 @@
 payable_id,date,category,type,amount,reason,notes
 SAL-001,2026-11-25,Staff Salary Payable,Unpaid,3900,Insufficient operating cash,Salary balance noted at the bottom of GKU's 25 Nov closing sheet. Could not be paid because sales and operating cash were short.
 SAL-001,2026-11-27,Staff Salary Payable,Paid,800,,Part of the 5800 wages paid on 27 Nov, reclassified against the 25 Nov balance (reconfirmed with GKU). Not a new expense or extra cash movement.
+SAL-001,2026-11-28,Staff Salary Payable,Paid,500,,Part of the 6000 wages paid on 28 Nov, against the 25 Nov balance (confirmed with GKU). Not a new expense or extra cash movement.
