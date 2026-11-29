@@ -38,6 +38,8 @@ purch = [dict(r, supplier=canon(r["supplier"]), sheet_name=r["supplier"], bill=I
 duepay = [dict(r, supplier=canon(r["supplier"]), amount=I(r["amount"])) for r in rd("due_payments.csv")]
 # Unpaid staff wages: "Unpaid" adds a cost and a balance owed to staff; "Paid" clears it from cash, never a second expense
 sdues = [dict(r, amount=I(r["amount"])) for r in rd("staff_dues.csv")]
+# Supplier balance corrections: change a supplier's due only (no purchase, payment, expense or cash effect)
+sadj = [dict(r, supplier=canon(r["supplier"]), amount=I(r["amount"])) for r in rd("supplier_adjustments.csv")]
 for x in sdues:
     if x["type"] not in ("Unpaid", "Paid"): sys.exit(f"RECONCILIATION FAILED: staff_dues type {x['type']}")
 # one register line per payable: amount, settled, outstanding, status (Paid rows reference the payable_id)
@@ -67,7 +69,9 @@ for c in closing:
     for x in paid_dues:
         if sup_due.get(x["supplier"], 0) < x["amount"]: warnings.append(f"{d}: {x['supplier']} paid {x['amount'] - max(sup_due.get(x['supplier'], 0), 0)} more than owed, held as a supplier credit")
         sup_due[x["supplier"]] = sup_due.get(x["supplier"], 0) - x["amount"]
-    grand += I(c["due_total"])
+    day_adj = [x for x in sadj if x["date"] == d]
+    for x in day_adj: sup_due[x["supplier"]] = sup_due.get(x["supplier"], 0) + x["amount"]
+    grand += I(c["due_total"]) + sum(x["amount"] for x in day_adj)
     if c["grand_due"].strip() and I(c["grand_due"]) != grand: problems.append(f"{d}: grand due {grand} != sheet {c['grand_due']}")
     staff_paid = sum(I(c[f]) for f, _, _ in STAFF)
     into_till = sum(int(a["amount"]) - sum(int(x["amount"]) for x in rd("supplier_settlements.csv") if x.get("funded_from") == a["advance_id"])
@@ -107,7 +111,7 @@ for a in rd("cash_advances.csv"):
 if problems: sys.exit("RECONCILIATION FAILED (daily closing): " + "; ".join(problems))
 for w in warnings: print("WARNING:", w)
 open_items = [dict(r, amount=I(r["amount"])) for r in rd("open_items.csv")]
-current = {"staff_dues": sdues, "staff_payables": payables_staff, "staff_due": wage_due, "open_items": open_items, "from": CUR_FROM, "closing": closing, "purchases": purch, "due_payments": duepay, "grand_due": grand,
+current = {"supplier_adjustments": sadj, "adj_total": sum(x["amount"] for x in sadj), "staff_dues": sdues, "staff_payables": payables_staff, "staff_due": wage_due, "open_items": open_items, "from": CUR_FROM, "closing": closing, "purchases": purch, "due_payments": duepay, "grand_due": grand,
            "supplier_due": {k: v for k, v in sup_due.items() if v}, "warnings": warnings,
            "unverified": sorted({p["supplier"] for p in purch if (p.get("verify") or "").startswith("UNVERIFIED")})}
 

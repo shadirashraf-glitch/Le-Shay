@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T12:15+00:00",
+"updated": "2026-11-29T17:34+00:00",
 "sales": [
 {
 "date": "2026-09-28",
@@ -7984,6 +7984,16 @@
 }
 ],
 "current": {
+"supplier_adjustments": [
+{
+"adj_id": "ADJ-001",
+"date": "2026-11-24",
+"supplier": "Chicken",
+"amount": -8,
+"reason": "Supplier balance correction: 24 Nov chicken due agreed at 5870 (5878 calculated). Not a payment or an expense change."
+}
+],
+"adj_total": -8,
 "staff_dues": [
 {
 "payable_id": "SAL-001",
@@ -8321,7 +8331,7 @@
 "bills_total": "7714",
 "paid_total": "4930",
 "due_total": "2784",
-"grand_due": "37135",
+"grand_due": "37127",
 "checked_by_gku": "",
 "notes": "Opening corrected to 1654 (23 Nov corrected closing; sheet crossed out 1440). Handwritten closing 1757 used purchases instead of payments. Auto 50 confirmed paid same day by owner; closing 4541. Room rent 535 in the electricity box. Cash sales blank.",
 "into_till": 0,
@@ -8330,7 +8340,7 @@
 "wage_due": 0,
 "staff_paid": 7485,
 "due_paid": 2168,
-"grand_calc": 37135,
+"grand_calc": 37127,
 "closing_calc": 4541,
 "cash_assumed": true
 },
@@ -8355,19 +8365,16 @@
 "bills_total": "8996",
 "paid_total": "6524",
 "due_total": "2472",
-"grand_due": "39607",
+"grand_due": "39599",
 "checked_by_gku": "",
 "notes": "Opening corrected to 4541 (24 Nov closing after Auto 50 confirmed paid); sheet showed opening 4591 and closing 1817. Note on sheet: salary balance about 3900",
-"null": [
-" unconfirmed. Room rent 535 in the electricity box. Cash sales blank."
-],
 "into_till": 0,
 "wage_due_added": 3900,
 "wage_due_paid": 0,
 "wage_due": 3900,
 "staff_paid": 3685,
 "due_paid": 1570,
-"grand_calc": 39607,
+"grand_calc": 39599,
 "closing_calc": 1767,
 "cash_assumed": true
 },
@@ -8392,7 +8399,7 @@
 "bills_total": "13031",
 "paid_total": "5826",
 "due_total": "7205",
-"grand_due": "46812",
+"grand_due": "46804",
 "checked_by_gku": "",
 "notes": "Opening corrected to 1767 (25 Nov closing after Auto 50 confirmed paid); sheet showed opening 1817 and closing 3974. Milk due corrected to 305 (sheet 650). Room rent 535 in the electricity box. Cash sales blank.",
 "into_till": 0,
@@ -8401,7 +8408,7 @@
 "wage_due": 3900,
 "staff_paid": 7985,
 "due_paid": 1464,
-"grand_calc": 46812,
+"grand_calc": 46804,
 "closing_calc": 3924,
 "cash_assumed": true
 },
@@ -8426,7 +8433,7 @@
 "bills_total": "8655",
 "paid_total": "9290",
 "due_total": "-635",
-"grand_due": "46177",
+"grand_due": "46169",
 "checked_by_gku": "",
 "notes": "Opening corrected to 3924 (26 Nov corrected closing); sheet showed opening 3974 and closing 7379. Owner additional cash 10000 = ADV-005. Room rent 535 in the electricity box. Cash sales blank.",
 "into_till": 0,
@@ -8435,7 +8442,7 @@
 "wage_due": 3900,
 "staff_paid": 7485,
 "due_paid": 5360,
-"grand_calc": 46177,
+"grand_calc": 46169,
 "closing_calc": 7329,
 "cash_assumed": true
 }
@@ -10258,13 +10265,13 @@
 "notes": "Payment against gas due (two cylinders); no new gas purchased"
 }
 ],
-"grand_due": 46177,
+"grand_due": 46169,
 "supplier_due": {
 "Samoosa": 660,
 "Fish / Water": 520,
 "Milk": 455,
 "Vegetable": 6227,
-"Chicken": 7458,
+"Chicken": 7450,
 "Snack": 5581,
 "Kallumakkai": 5796,
 "Gas": 7710,

@@ -547,9 +547,9 @@ function model(j) {
   const HD = d3.sum(hist, x => x.amount), SET = d3.sum(hist, x => x.settled), DUES = HD - SET, SETdirect = d3.sum(settlements.filter(x => !x.funded_from), x => x.amount), SETadv = SET - SETdirect;
   const hd = daily.filter(x => x.date <= j.period_closed), HS = d3.sum(hd, x => x.sales), HE = d3.sum(hd, x => x.spend);
   const HCUM = HS - HE - OC - tasting, H = { days: hd.length, S: HS, E: HE, T: HS - HE, CUM: HCUM, ECON: HCUM - HD };
-  const cur = j.current || { closing: [], purchases: [], due_payments: [], grand_due: 0, supplier_due: {} }, NEWDUE = cur.grand_due || 0, STAFFDUE = cur.staff_due || 0;
+  const cur = j.current || { closing: [], purchases: [], due_payments: [], grand_due: 0, supplier_due: {} }, NEWDUE = cur.grand_due || 0, ADJ = cur.adj_total || 0, STAFFDUE = cur.staff_due || 0;
   const tastingFromAdv = (j.pending || []).some(p => /launch tasting/i.test(p.item) && /advance/i.test(p.funded_from || ''));
-  return { ...j, cur, NEWDUE, STAFFDUE, payables, settlements, hist, HD, SET, SETdirect, SETadv, DUES, H, newAdv, advNew, advAll: adv + advNew, fundPaid: fundTotal + advNew + SETdirect, tastingFromAdv, daily, weeks, cats, L, ownerCosts, tasting, S, E, T: S - E, OC, OP: S - E - OC, CUM: S - E - OC - tasting + NEWDUE + STAFFDUE, fundTotal, adv, stockOwner, direct: OC + stockOwner };
+  return { ...j, cur, NEWDUE, ADJ, STAFFDUE, payables, settlements, hist, HD, SET, SETdirect, SETadv, DUES, H, newAdv, advNew, advAll: adv + advNew, fundPaid: fundTotal + advNew + SETdirect, tastingFromAdv, daily, weeks, cats, L, ownerCosts, tasting, S, E, T: S - E, OC, OP: S - E - OC, CUM: S - E - OC - tasting + NEWDUE - ADJ + STAFFDUE, fundTotal, adv, stockOwner, direct: OC + stockOwner };
 }
 function win(k) { const d = D.daily, n = d.length, cur = d.slice(-k), prev = d.slice(Math.max(0, n - 2 * k), n - k); return { cur: d3.sum(cur, x => x.net), prev: d3.sum(prev, x => x.net), pn: prev.length, cn: cur.length, cs: d3.sum(cur, x => x.sales) }; }
 
@@ -615,7 +615,7 @@ function curTotals() {
   const t = { days: cl.length, sales: d3.sum(cl, c => +c.total_sales), bills: d3.sum(P_, p => p.bill), paid: d3.sum(P_, p => p.paid), due: d3.sum(P_, p => p.due),
     wages: d3.sum(cl, c => +c.staff_wages || 0), rent: d3.sum(cl, c => +c.shop_rent || 0), gku: d3.sum(cl, c => +c.gku_salary || 0), room: d3.sum(cl, c => +c.room_rent || 0),
     other: d3.sum(cl, c => (+c.electricity || 0) + (+c.firoz_salary || 0)), duePaid: d3.sum(D.cur.due_payments, x => x.amount), owner: d3.sum(cl, c => +c.owner_cash || 0), wDue: d3.sum(cl, c => c.wage_due_added || 0), wPaid: d3.sum(cl, c => c.wage_due_paid || 0) };
-  t.staff = t.wages + t.wDue + t.rent + t.gku + t.room + t.other; t.result = t.sales - t.bills - t.staff; t.cash = t.sales - t.paid - (t.staff - t.wDue) - t.duePaid - t.wPaid;
+  t.staff = t.wages + t.wDue + t.rent + t.gku + t.room + t.other; t.result = t.sales - t.bills - t.staff - D.ADJ; t.cash = t.sales - t.paid - (t.staff - t.wDue) - t.duePaid - t.wPaid;
   return t;
 }
 function curPeriod() {
@@ -631,6 +631,7 @@ function curPeriod() {
   row(rows, 'GKU salary', 'paid daily from the till', inr(-t.gku));
   row(rows, 'Room rent', t.room ? '' : 'from 18 Nov', inr(-t.room));
   if (t.other) row(rows, 'Electricity and Firoz salary', '', inr(-t.other));
+  if (D.ADJ) row(rows, 'Supplier balance corrections', (D.cur.supplier_adjustments || []).map(x => x.supplier + ' ' + fd(x.date)).join(', ') + ' · not a payment', (D.ADJ < 0 ? '+' : '') + inr(-D.ADJ));
   row(rows, 'Operating result', 'sales minus all costs incurred', inr(t.result), 'sum');
   row(rows, 'Cash result', 'sales minus everything actually paid', inr(t.cash), t.cash < 0 ? 'neg' : 'pos');
   if (t.owner) row(rows, 'Owner additional cash', 'cash advances put into the till, not revenue', '+' + inr(t.owner));
@@ -732,11 +733,12 @@ function operations() {
   D.ownerCosts.forEach(r => row(br, (WHO[r.transaction_id] || r.original_description) + ', October', r.classification === 'October electricity' ? 'owner-paid, October only' : 'management salary, owner-paid', inr(-r.amount_inr)));
   row(br, 'Operating result', '', inr(D.OP), 'tot ' + (D.OP >= 0 ? 'pos' : 'neg'));
   row(br, 'Launch tasting', '26–27 Sep, paid from cash advances', inr(-D.tasting));
-  if (D.NEWDUE) row(br, 'Supplier bills from 16 Nov not yet paid', 'in expenses at bill value, added back for the cash view', '+' + inr(D.NEWDUE));
+  if (D.NEWDUE) row(br, 'Supplier bills from 16 Nov not yet paid', 'in expenses at bill value, added back for the cash view', '+' + inr(D.NEWDUE - D.ADJ));
   if (D.STAFFDUE) row(br, 'Staff wages not yet paid', 'in expenses, added back for the cash view', '+' + inr(D.STAFFDUE));
   row(br, 'Cumulative cash-flow ' + (D.CUM < 0 ? 'shortfall' : 'surplus'), 'since opening, cash view', inr(D.CUM), 'sum');
   if (D.HD) row(br, 'Historical supplier liabilities to ' + fd(D.period_closed), D.DUES ? inr(D.DUES) + ' still outstanding' : 'settled ' + fd(d3.max(D.hist, x => x.last_paid)) + (D.SETadv ? ' from the owner\'s cash advance' : ' by owner'), inr(-D.HD), '', { text: D.DUES ? 'Unpaid' : 'Settled' });
   if (D.NEWDUE) row(br, 'Supplier due from 16 Nov', 'Grand Total Due', inr(-D.NEWDUE), '', { text: 'Unpaid' });
+  if (D.ADJ) row(br, 'Supplier balance corrections', (D.cur.supplier_adjustments || []).map(x => x.supplier + ' ' + fd(x.date)).join(', ') + ' · non-cash', (D.ADJ < 0 ? '+' : '') + inr(-D.ADJ));
   if (D.STAFFDUE) row(br, 'Staff salary payable', 'unpaid / pending', inr(-D.STAFFDUE), '', { text: 'Unpaid' });
   if (D.HD || D.NEWDUE || D.STAFFDUE) row(br, 'Total operating shortfall incl. liabilities', '', inr(D.CUM - D.HD - D.NEWDUE - D.STAFFDUE), 'sum');
   $('periods').replaceChildren(...[[7, 'Last 7 days'], [30, 'Last 30 days']].map(([k, lab]) => { const w = win(k), t = el('div', 'kpi sm-val');
@@ -945,14 +947,15 @@ function supplierTracker() {
   const p = PER[ST.per], has = !!p.to && days.some(d => d >= p.from && d <= p.to);
   const ev = [];
   D.cur.purchases.forEach(x => ev.push({ s: x.supplier, d: x.date, bill: x.bill, paid: x.paid, note: [x.sheet_name !== x.supplier ? 'written as ' + x.sheet_name : '', /^UNVERIFIED/.test(x.verify || '') ? 'unpaid status not yet verified' : ''].filter(Boolean).join('; ') }));
+  (D.cur.supplier_adjustments || []).forEach(x => ev.push({ s: x.supplier, d: x.date, bill: 0, paid: 0, adj: x.amount, note: 'balance correction ' + inr(x.amount) }));
   D.cur.due_payments.forEach(x => ev.push({ s: x.supplier, d: x.date, bill: 0, paid: x.amount, note: 'includes payment against an earlier due' }));
   ev.sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : b.bill - a.bill);
   const sups = d3.rollups(ev, v => v, e => e.s).map(([s, v]) => {
-    let run = 0; const hist = d3.rollups(v, g => ({ d: g[0].d, bill: d3.sum(g, e => e.bill), paid: d3.sum(g, e => e.paid), note: [...new Set(g.map(e => e.note).filter(Boolean))].join('; ') }), e => e.d)
-      .map(([, e]) => { run += e.bill - e.paid; return { ...e, bal: run }; });
-    const upto = d => d3.sum(v.filter(e => e.d <= d), e => e.bill - e.paid);
+    let run = 0; const hist = d3.rollups(v, g => ({ d: g[0].d, bill: d3.sum(g, e => e.bill), paid: d3.sum(g, e => e.paid), adj: d3.sum(g, e => e.adj || 0), note: [...new Set(g.map(e => e.note).filter(Boolean))].join('; ') }), e => e.d)
+      .map(([, e]) => { run += e.bill - e.paid + (e.adj || 0); return { ...e, bal: run }; });
+    const upto = d => d3.sum(v.filter(e => e.d <= d), e => e.bill - e.paid + (e.adj || 0));
     const inP = has ? v.filter(e => e.d >= p.from && e.d <= p.to) : [];
-    const close = has ? upto(p.to) : 0, open = has ? d3.sum(v.filter(e => e.d < p.from), e => e.bill - e.paid) : 0;
+    const close = has ? upto(p.to) : 0, open = has ? d3.sum(v.filter(e => e.d < p.from), e => e.bill - e.paid + (e.adj || 0)) : 0;
     return { s, hist, inP, open, close, bill: d3.sum(inP, e => e.bill), paid: d3.sum(inP, e => e.paid), seen: has && v.some(e => e.d <= p.to),
       status: close > 0 ? 'Pending' : close < 0 ? 'Overpaid' : 'Settled' };
   }).filter(x => x.seen && (x.inP.length || x.close));
@@ -1046,6 +1049,7 @@ function records() {
     ...(D.cur.closing.length ? ['Reported opening cash on ' + fd(D.cur.closing[0].date) + ' (' + inr(+D.cur.closing[0].opening_cash) + ') differs from the 15 Nov estimate (' + inr(D.adv + D.H.T - (D.tastingFromAdv ? D.tasting : 0)) + '). Reason to be confirmed.'] : []),
     ...(D.cur.warnings || []),
     ...(D.STAFFDUE ? ['Staff Salary Payable: ' + inr(D.STAFFDUE) + ' outstanding, unpaid / pending (' + (D.cur.staff_dues || []).filter(x => x.type === 'Unpaid').map(x => fd(x.date) + ' ' + inr(x.amount)).join(', ') + '). Reason: insufficient operating cash. Not deducted from cash until paid.'] : []),
+    ...(D.cur.supplier_adjustments || []).map(x => fd(x.date) + ': supplier balance correction, ' + x.supplier + ' ' + inr(x.amount) + '. ' + x.reason),
     ...(D.cur.open_items || []).filter(o => o.status !== 'Resolved').map(o => fd(o.date) + ': ' + o.item + ', about ' + inr(o.amount) + '. ' + o.status + '. ' + o.notes),
     'Period up to ' + fd(D.period_closed) + ' is closed. From ' + fd(d3.utcFormat('%Y-%m-%d')(d3.utcDay.offset(P(D.period_closed), 1))) + ' the manager uses the new daily template.',
     'Dates of the three cash advances before 16 Nov are not confirmed, and payment method is not recorded for any expense before 16 Nov.',

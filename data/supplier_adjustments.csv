@@ -1,0 +1,2 @@
+adj_id,date,supplier,amount,reason
+ADJ-001,2026-11-24,Chicken,-8,Supplier balance correction: 24 Nov chicken due agreed at 5870 (5878 calculated). Not a payment or an expense change.
