@@ -166,3 +166,11 @@ date,supplier,category,bill,paid,due,bill_no,verify
 2026-11-28,Kallumakkai,Snacks & ice cream,1268,1268,0,3764,
 2026-11-28,Banana / Ice cream,Snacks & ice cream,280,280,0,970,
 2026-11-28,Beef,"Meat, fish & eggs",1080,0,1080,11880,
+2026-11-29,Samoosa,Snacks & ice cream,330,330,0,710,
+2026-11-29,Anadhi,Groceries,1776,1776,0,,
+2026-11-29,Egg / Disposable / Handwash,"Meat, fish & eggs",440,440,0,,
+2026-11-29,Room agreement / Waste,Utilities & misc,100,100,0,,Written as Waste / cooldrinks
+2026-11-29,Milk,Milk,800,345,455,455,
+2026-11-29,Snack,Snacks & ice cream,1110,0,1110,7381,
+2026-11-29,Kallumakkai,Snacks & ice cream,1255,0,1255,5019,
+2026-11-29,Banana / Ice cream,Snacks & ice cream,100,100,0,970,

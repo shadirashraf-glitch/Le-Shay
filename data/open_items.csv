@@ -1,3 +1,3 @@
 date,item,amount,status,notes
 2026-11-25,Salary balance (handwritten note on sheet),3900,Resolved,Owner confirmed: unpaid wages balance. Recorded in staff_dues.csv.
-2026-11-28,Vegetable grand due difference (sheet 7281 vs ledger 7287),6,Needs confirmation,"Ledger: 27 Nov due 6227 + 28 Nov bill 1060 = 7287. Sheet carried 7281, so its grand due is 48156 instead of 48162. Dashboard uses 7287 / 48162; no balancing adjustment made."
+2026-11-28,Vegetable grand due difference (sheet 7281 vs ledger 7287),6,Needs confirmation,"Ledger: 27 Nov due 6227 + 28 Nov bill 1060 = 7287. Sheet carried 7281, so its grand due is 48156 instead of 48162. Dashboard uses 7287 / 48162; no balancing adjustment made. Still carried on the 29 Nov sheet (vegetable 7281, grand due 47256 vs ledger 47262)."

@@ -21,3 +21,6 @@ date,supplier,amount,notes
 2026-11-27,Gas,5140,Payment against gas due (two cylinders); no new gas purchased
 2026-11-28,Milk,455,Clears 27 Nov milk due (800 paid: 455 old due + 345 against today 995)
 2026-11-28,Kallumakkai,2032,Part payment of earlier kallumakkai due (3300 paid: 1268 today + 2032 old due)
+2026-11-29,Samoosa,170,Part payment of earlier samoosa due (500 paid: 330 today + 170 old due)
+2026-11-29,Milk,650,Clears 28 Nov milk due (995 paid: 650 old due + 345 against today 800)
+2026-11-29,Beef,2900,Payment against earlier beef dues; no beef purchased today
