@@ -24,3 +24,6 @@ date,supplier,amount,notes
 2026-11-29,Samoosa,170,Part payment of earlier samoosa due (500 paid: 330 today + 170 old due)
 2026-11-29,Milk,650,Clears 28 Nov milk due (995 paid: 650 old due + 345 against today 800)
 2026-11-29,Beef,2900,Payment against earlier beef dues; no beef purchased today
+2026-11-30,Milk,455,Clears 29 Nov milk due (800 paid: 455 old due + 345 against today 1145)
+2026-11-30,Snack,1730,Part payment of earlier snack due (2800 paid: 1070 today + 1730 old due)
+2026-11-30,Kallumakkai,1401,Part payment of earlier kallumakkai due (2500 paid: 1099 today + 1401 old due)
