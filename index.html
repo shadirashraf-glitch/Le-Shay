@@ -568,7 +568,7 @@ function overview() {
   setVal('o-30', w30.cur, true); $('o-30d').replaceChildren(delta(w30.cur / w30.cn * 7, w30.pn ? w30.prev / w30.pn * 7 : 0, 'the ' + w30.pn + ' days before', ' a week'));
   $('o-30c').textContent = 'Sales ' + inr(w30.cs) + ' · ' + inr(w30.cs / w30.cn) + ' a day';
   mixSummary($('o-mix'), true);
-  setVal('o-fund', D.fundPaid); $('o-fund-c').textContent = D.L.length + ' transactions' + (D.advNew ? ' + ' + inr(D.advNew) + ' Nov cash advances' : '') + (D.SETdirect ? ' + ' + inr(D.SETdirect) + ' supplier settlements' : '') + ' · includes ' + inr(D.deposit) + ' refundable deposit';
+  setVal('o-fund', D.fundPaid); $('o-fund-c').textContent = D.L.length + ' transactions' + (D.advNew ? ' + ' + inr(D.advNew) + ' cash advances since 23 Nov' : '') + (D.SETdirect ? ' + ' + inr(D.SETdirect) + ' supplier settlements' : '') + ' · includes ' + inr(D.deposit) + ' refundable deposit';
   setVal('o-fund-ex', D.fundPaid - D.deposit);
   const fc = D.funding_classes, parts = [
     ['Pre-opening, excl. deposit', fc['Pre-opening investment'] - D.deposit, 'var(--gold)'], ['Refundable deposit', D.deposit, 'var(--beige)'],
@@ -647,7 +647,7 @@ function histPosition() {
   row(rows, 'Total historical operating shortfall', 'including unpaid liabilities', inr(H.ECON), 'sum');
   row(rows, 'Of the liabilities: settled by owner', !D.SET ? 'none yet' : D.SETadv ? 'paid by GKU from the owner\'s ' + D.newAdv.filter(a => a.funds_used).map(a => inr(a.amount)).join(' + ') + ' advance' : 'owner-funded settlements', inr(D.SET), D.SET && !D.DUES ? 'pos' : '');
   row(rows, 'Of the liabilities: still outstanding', D.DUES ? 'owner to settle' : 'fully settled', inr(D.DUES), D.DUES ? 'neg' : 'pos');
-  row(rows, 'Owner funding actually paid', D.advNew ? 'to date, incl. ' + inr(D.advNew) + ' Nov cash advances' : 'to date', inr(D.fundPaid), 'tot');
+  row(rows, 'Owner funding actually paid', D.advNew ? 'to date, incl. ' + inr(D.advNew) + ' cash advances since 23 Nov' : 'to date', inr(D.fundPaid), 'tot');
   $('o-hist-note').textContent = 'The liabilities belong to the period before 16 Nov, so they count in the total historical operating shortfall. Settling them lowers the outstanding balance. The owner money used is counted once in owner funding, either as a direct payment or, as here, through the cash advance that paid them. The settlement is never counted as an expense, and the cash-flow and total operating shortfalls do not change.';
 }
 function duesCard(id) {

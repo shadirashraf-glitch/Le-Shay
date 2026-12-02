@@ -188,3 +188,13 @@ date,supplier,category,bill,paid,due,bill_no,verify
 2026-11-30,Petrol / Fruits,Produce & batter,260,260,0,,
 2026-11-30,Banana / Ice cream,Snacks & ice cream,100,100,0,970,
 2026-11-30,Beef,"Meat, fish & eggs",1080,0,1080,10060,
+2026-12-01,Samoosa,Snacks & ice cream,220,220,0,655,
+2026-12-01,Anadhi,Groceries,2198,2198,0,,
+2026-12-01,Egg / Disposable / Handwash,"Meat, fish & eggs",235,235,0,,
+2026-12-01,Dosa mavu,Produce & batter,200,200,0,,
+2026-12-01,Room agreement / Waste,Utilities & misc,100,100,0,,Written as Waste / cooldrinks
+2026-12-01,Milk,Milk,930,0,930,930,
+2026-12-01,Vegetable,Produce & batter,1020,0,1020,9002,
+2026-12-01,Snack,Snacks & ice cream,1110,0,1110,6761,
+2026-12-01,Kallumakkai,Snacks & ice cream,1190,1190,0,2494,
+2026-12-01,Banana / Ice cream,Snacks & ice cream,4040,0,4040,4040,

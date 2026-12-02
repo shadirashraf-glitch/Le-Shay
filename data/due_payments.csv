@@ -27,3 +27,7 @@ date,supplier,amount,notes
 2026-11-30,Milk,455,Clears 29 Nov milk due (800 paid: 455 old due + 345 against today 1145)
 2026-11-30,Snack,1730,Part payment of earlier snack due (2800 paid: 1070 today + 1730 old due)
 2026-11-30,Kallumakkai,1401,Part payment of earlier kallumakkai due (2500 paid: 1099 today + 1401 old due)
+2026-12-01,Samoosa,275,Part payment of earlier samoosa due (495 paid: 220 today + 275 old due)
+2026-12-01,Milk,800,Clears 30 Nov milk due (800 paid); today's 930 bill unpaid
+2026-12-01,Kallumakkai,1124,Part payment of earlier kallumakkai due (2314 paid: 1190 today + 1124 old due)
+2026-12-01,Banana / Ice cream,970,Clears earlier banana / ice cream due (970 paid); today's 4040 bill unpaid
