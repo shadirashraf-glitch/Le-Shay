@@ -198,3 +198,16 @@ date,supplier,category,bill,paid,due,bill_no,verify
 2026-12-01,Snack,Snacks & ice cream,1110,0,1110,6761,
 2026-12-01,Kallumakkai,Snacks & ice cream,1190,1190,0,2494,
 2026-12-01,Banana / Ice cream,Snacks & ice cream,4040,0,4040,4040,
+2026-12-02,Samoosa,Snacks & ice cream,220,0,220,875,
+2026-12-02,Anadhi,Groceries,1691,1691,0,,
+2026-12-02,Egg / Disposable / Handwash,"Meat, fish & eggs",180,180,0,,
+2026-12-02,Dosa mavu,Produce & batter,200,200,0,,
+2026-12-02,Room agreement / Waste,Utilities & misc,100,100,0,,Written as Waste / cooldrinks
+2026-12-02,Milk,Milk,650,0,650,650,
+2026-12-02,Vegetable,Produce & batter,425,425,0,7287,
+2026-12-02,Chicken,"Meat, fish & eggs",950,0,950,10240,
+2026-12-02,Snack,Snacks & ice cream,1000,1000,0,5581,
+2026-12-02,Kallumakkai,Snacks & ice cream,1190,0,1190,,Balance not written on the sheet; ledger 3684 (2494 + 1190).
+2026-12-02,Petrol / Fruits,Produce & batter,536,536,0,,
+2026-12-02,Banana / Ice cream,Snacks & ice cream,100,100,0,4040,
+2026-12-02,Beef,"Meat, fish & eggs",1080,1080,0,9040,

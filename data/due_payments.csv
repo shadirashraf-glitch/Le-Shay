@@ -31,3 +31,7 @@ date,supplier,amount,notes
 2026-12-01,Milk,800,Clears 30 Nov milk due (800 paid); today's 930 bill unpaid
 2026-12-01,Kallumakkai,1124,Part payment of earlier kallumakkai due (2314 paid: 1190 today + 1124 old due)
 2026-12-01,Banana / Ice cream,970,Clears earlier banana / ice cream due (970 paid); today's 4040 bill unpaid
+2026-12-02,Milk,930,Clears 1 Dec milk due (930 paid); today's 650 bill unpaid
+2026-12-02,Vegetable,1715,Part payment of earlier vegetable due (2140 paid: 425 today + 1715 old due)
+2026-12-02,Snack,1180,Part payment of earlier snack due (2180 paid: 1000 today + 1180 old due)
+2026-12-02,Beef,1020,Part payment of earlier beef due (2100 paid: 1080 today + 1020 old due)

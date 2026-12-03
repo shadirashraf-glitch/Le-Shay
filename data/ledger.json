@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T20:23+00:00",
+"updated": "2026-12-03T20:40+00:00",
 "sales": [
 {
 "date": "2026-09-28",
@@ -341,6 +341,13 @@
 "sales": 13415,
 "kitchen": 2250,
 "juice": 975,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"sales": 10970,
+"kitchen": 1660,
+"juice": 1955,
 "period": "current"
 }
 ],
@@ -5394,6 +5401,125 @@
 "category": "Room rent",
 "amount": 535,
 "period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Samoosa · unpaid",
+"category": "Snacks & ice cream",
+"amount": 220,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 1691,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"amount": 180,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Dosa mavu",
+"category": "Produce & batter",
+"amount": 200,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Milk · unpaid",
+"category": "Milk",
+"amount": 650,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Vegetable",
+"category": "Produce & batter",
+"amount": 425,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Chicken · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 950,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Snack",
+"category": "Snacks & ice cream",
+"amount": 1000,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Kallumakkai · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1190,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Petrol / Fruits",
+"category": "Produce & batter",
+"amount": 536,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Beef",
+"category": "Meat, fish & eggs",
+"amount": 1080,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 5800,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-02",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
 }
 ],
 "preopening": [
@@ -8563,6 +8689,13 @@
 "amount": 6,
 "status": "Needs confirmation",
 "notes": "GKU's supplier balances on the 30 Nov sheet add to 46676, not 46670. Separate from the chicken and vegetable differences. Ledger grand due 47531."
+},
+{
+"date": "2026-12-02",
+"item": "Sheet grand due omits Kallumakkai (written 45943 vs ledger 49627)",
+"amount": 3684,
+"status": "Needs confirmation",
+"notes": "Kallumakkai bill 1190 unpaid, balance column left blank. Ledger 2494 + 1190 = 3684. Sheet total 45943 is exactly the ledger 49627 minus 3684. Ask GKU to carry 3684 for Kallumakkai on the 3 Dec sheet."
 }
 ],
 "from": "2026-11-16",
@@ -9124,6 +9257,43 @@
 "due_paid": 3169,
 "grand_calc": 51462,
 "closing_calc": 9899,
+"cash_assumed": true
+},
+{
+"date": "2026-12-02",
+"kitchen": "1660",
+"juice": "1955",
+"counter": "7355",
+"total_sales": "10970",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "9899",
+"owner_cash": "",
+"closing_cash": "3227",
+"staff_count": "",
+"staff_wages": "5800",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "8322",
+"paid_total": "10157",
+"due_total": "-1835",
+"grand_due": "49627",
+"checked_by_gku": "",
+"notes": "Owner confirmed sales 10970 (sections 1660 + 1955 + 7355); handwritten total 11010 and closing 3267 replaced. Sheet grand due 45943 omits kallumakkai balance 3684 (no balance written); ledger 49627. Salary due 1600",
+"null": [
+" nothing paid against it. Room rent 535 in the electricity box. Staff count blank. Cash sales blank."
+],
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 1600,
+"staff_paid": 7485,
+"due_paid": 4845,
+"grand_calc": 49627,
+"closing_calc": 3227,
 "cash_assumed": true
 }
 ],
@@ -11316,6 +11486,149 @@
 "bill_no": "4040",
 "verify": "",
 "sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-02",
+"supplier": "Samoosa",
+"category": "Snacks & ice cream",
+"bill": 220,
+"paid": 0,
+"due": 220,
+"bill_no": "875",
+"verify": "",
+"sheet_name": "Samoosa"
+},
+{
+"date": "2026-12-02",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 1691,
+"paid": 1691,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-02",
+"supplier": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"bill": 180,
+"paid": 180,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Egg / Disposable / Handwash"
+},
+{
+"date": "2026-12-02",
+"supplier": "Dosa mavu",
+"category": "Produce & batter",
+"bill": 200,
+"paid": 200,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Dosa mavu"
+},
+{
+"date": "2026-12-02",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "Written as Waste / cooldrinks",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-02",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 650,
+"paid": 0,
+"due": 650,
+"bill_no": "650",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-02",
+"supplier": "Vegetable",
+"category": "Produce & batter",
+"bill": 425,
+"paid": 425,
+"due": 0,
+"bill_no": "7287",
+"verify": "",
+"sheet_name": "Vegetable"
+},
+{
+"date": "2026-12-02",
+"supplier": "Chicken",
+"category": "Meat, fish & eggs",
+"bill": 950,
+"paid": 0,
+"due": 950,
+"bill_no": "10240",
+"verify": "",
+"sheet_name": "Chicken"
+},
+{
+"date": "2026-12-02",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 1000,
+"paid": 1000,
+"due": 0,
+"bill_no": "5581",
+"verify": "",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-02",
+"supplier": "Kallumakkai",
+"category": "Snacks & ice cream",
+"bill": 1190,
+"paid": 0,
+"due": 1190,
+"bill_no": "",
+"verify": "Balance not written on the sheet; ledger 3684 (2494 + 1190).",
+"sheet_name": "Kallumakkai"
+},
+{
+"date": "2026-12-02",
+"supplier": "Petrol / Fruits",
+"category": "Produce & batter",
+"bill": 536,
+"paid": 536,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Petrol / Fruits"
+},
+{
+"date": "2026-12-02",
+"supplier": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "4040",
+"verify": "",
+"sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-02",
+"supplier": "Beef",
+"category": "Meat, fish & eggs",
+"bill": 1080,
+"paid": 1080,
+"due": 0,
+"bill_no": "9040",
+"verify": "",
+"sheet_name": "Beef"
 }
 ],
 "due_payments": [
@@ -11510,20 +11823,44 @@
 "supplier": "Banana / Ice cream",
 "amount": 970,
 "notes": "Clears earlier banana / ice cream due (970 paid); today's 4040 bill unpaid"
+},
+{
+"date": "2026-12-02",
+"supplier": "Milk",
+"amount": 930,
+"notes": "Clears 1 Dec milk due (930 paid); today's 650 bill unpaid"
+},
+{
+"date": "2026-12-02",
+"supplier": "Vegetable",
+"amount": 1715,
+"notes": "Part payment of earlier vegetable due (2140 paid: 425 today + 1715 old due)"
+},
+{
+"date": "2026-12-02",
+"supplier": "Snack",
+"amount": 1180,
+"notes": "Part payment of earlier snack due (2180 paid: 1000 today + 1180 old due)"
+},
+{
+"date": "2026-12-02",
+"supplier": "Beef",
+"amount": 1020,
+"notes": "Part payment of earlier beef due (2100 paid: 1080 today + 1020 old due)"
 }
 ],
-"grand_due": 51462,
+"grand_due": 49627,
 "supplier_due": {
-"Samoosa": 655,
+"Samoosa": 875,
 "Fish / Water": 520,
-"Milk": 930,
-"Vegetable": 9002,
-"Chicken": 9290,
-"Snack": 6761,
-"Kallumakkai": 2494,
+"Milk": 650,
+"Vegetable": 7287,
+"Chicken": 10240,
+"Snack": 5581,
+"Kallumakkai": 3684,
 "Gas": 7710,
 "Banana / Ice cream": 4040,
-"Beef": 10060
+"Beef": 9040
 },
 "warnings": [
 "2026-11-20: Banana / Ice cream paid 80 more than owed, held as a supplier credit",
