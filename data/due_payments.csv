@@ -37,3 +37,7 @@ date,supplier,amount,notes
 2026-12-02,Beef,1020,Part payment of earlier beef due (2100 paid: 1080 today + 1020 old due)
 2026-12-03,Kallumakkai,1349,Part payment of earlier kallumakkai due (2500 paid: 1151 today + 1349 old due)
 2026-12-04,Snack,1950,Part payment of earlier snack due (2500 paid: 550 today + 1950 old due)
+2026-12-05,Milk,1580,Clears earlier milk due (2665 paid: 1085 today + 1580 old due)
+2026-12-05,Vegetable,1021,Part payment of earlier vegetable due (2300 paid: 1279 today + 1021 old due)
+2026-12-05,Snack,725,Part payment of earlier snack due (2000 paid: 1275 today + 725 old due)
+2026-12-05,Kallumakkai,680,Part payment of earlier kallumakkai due (2000 paid: 1320 today + 680 old due)

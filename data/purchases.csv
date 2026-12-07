@@ -234,3 +234,17 @@ date,supplier,category,bill,paid,due,bill_no,verify
 2026-12-04,Snack,Snacks & ice cream,550,550,0,4121,Sheet 4121 vs ledger 4671 (6621 + 550 - 2500). Sheet left out the day's 550 purchase. Flagged.
 2026-12-04,Kallumakkai,Snacks & ice cream,1190,0,1190,3525,
 2026-12-04,Petrol / Fruits,Produce & batter,410,410,0,,
+2026-12-05,Anadhi,Groceries,1866,1866,0,,
+2026-12-05,Egg / Disposable / Handwash,"Meat, fish & eggs",200,200,0,,
+2026-12-05,Dosa mavu,Produce & batter,300,300,0,,
+2026-12-05,Fish / Water,"Meat, fish & eggs",980,980,0,520,
+2026-12-05,Room agreement / Waste,Utilities & misc,100,100,0,,Written as Waste / cooldrinks
+2026-12-05,Milk,Milk,1085,1085,0,0,
+2026-12-05,Vegetable,Produce & batter,1279,1279,0,7561,
+2026-12-05,Chicken,"Meat, fish & eggs",860,0,860,12010,
+2026-12-05,Snack,Snacks & ice cream,1275,1275,0,3396,Sheet 3396 vs ledger 3946; carries the 4 Dec 550 difference. Flagged.
+2026-12-05,Kallumakkai,Snacks & ice cream,1320,1320,0,2845,
+2026-12-05,Gas,Gas,2580,0,2580,10290,
+2026-12-05,Petrol / Fruits,Produce & batter,480,480,0,,
+2026-12-05,Banana / Ice cream,Snacks & ice cream,100,100,0,4040,
+2026-12-05,Beef,"Meat, fish & eggs",1080,0,1080,11200,
