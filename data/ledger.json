@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T20:03+00:00",
+"updated": "2026-12-07T20:08+00:00",
 "sales": [
 {
 "date": "2026-09-28",
@@ -369,6 +369,13 @@
 "sales": 17200,
 "kitchen": 5110,
 "juice": 2800,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"sales": 18140,
+"kitchen": 2100,
+"juice": 1275,
 "period": "current"
 }
 ],
@@ -5884,6 +5891,104 @@
 "category": "Room rent",
 "amount": 535,
 "period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Samoosa",
+"category": "Snacks & ice cream",
+"amount": 220,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 2601,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Fish / Water",
+"category": "Meat, fish & eggs",
+"amount": 680,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Milk · unpaid",
+"category": "Milk",
+"amount": 950,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Chicken · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 890,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Snack · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1938,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Petrol / Fruits",
+"category": "Produce & batter",
+"amount": 500,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"amount": 1720,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Beef",
+"category": "Meat, fish & eggs",
+"amount": 1080,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 6100,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-06",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
 }
 ],
 "preopening": [
@@ -9079,7 +9184,7 @@
 "item": "Snack balance difference (sheet 4121 vs ledger 4671)",
 "amount": 550,
 "status": "Needs confirmation",
-"notes": "Ledger: 3 Dec snack due 6621 + 4 Dec bill 550 - 2500 paid = 4671. Sheet 4121 = 6621 - 2500, so the day's 550 purchase was not added. Sheet grand due 52443 vs ledger 52993. Dashboard uses 4671; no adjustment made. Ask GKU to carry 4671 for snack on the 5 Dec sheet. Carried into the 5 Dec sheet: snack 3396 vs ledger 3946, grand due 52957 vs ledger 53507."
+"notes": "Ledger: 3 Dec snack due 6621 + 4 Dec bill 550 - 2500 paid = 4671. Sheet 4121 = 6621 - 2500, so the day's 550 purchase was not added. Sheet grand due 52443 vs ledger 52993. Dashboard uses 4671; no adjustment made. Ask GKU to carry 4671 for snack on the 5 Dec sheet. Carried into the 5 Dec sheet: snack 3396 vs ledger 3946, grand due 52957 vs ledger 53507. Carried into the 6 Dec sheet: snack 5334 vs ledger 5884, grand due 54045 vs ledger 54595."
 }
 ],
 "from": "2026-11-16",
@@ -9792,6 +9897,44 @@
 "due_paid": 4006,
 "grand_calc": 53507,
 "closing_calc": -2267,
+"cash_assumed": true
+},
+{
+"date": "2026-12-06",
+"kitchen": "2100",
+"juice": "1275",
+"counter": "14765",
+"total_sales": "18140",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "-2267",
+"owner_cash": "",
+"closing_cash": "-1503",
+"staff_count": "9",
+"staff_wages": "6100",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "10679",
+"paid_total": "9591",
+"due_total": "1088",
+"grand_due": "54595",
+"checked_by_gku": "",
+"notes": "Opening corrected to -2267 (5 Dec closing); sheet showed opening -2227 and closing -1463. The 40 difference is the 2 Dec sales correction carried forward. Calculated closing is negative: estimated funding gap",
+"null": [
+" not a verified cash count. Chicken paid entry crossed out; paid total supports 0. Sheet grand due 54045 vs ledger 54595: snack 5334 carries the 4 Dec 550 difference. Salary due 1100",
+" nothing paid. Room rent 535 in the electricity box. Cash sales blank."
+],
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 1100,
+"staff_paid": 7785,
+"due_paid": 2690,
+"grand_calc": 54595,
+"closing_calc": -1503,
 "cash_assumed": true
 }
 ],
@@ -12534,6 +12677,116 @@
 "bill_no": "11200",
 "verify": "",
 "sheet_name": "Beef"
+},
+{
+"date": "2026-12-06",
+"supplier": "Samoosa",
+"category": "Snacks & ice cream",
+"bill": 220,
+"paid": 220,
+"due": 0,
+"bill_no": "815",
+"verify": "",
+"sheet_name": "Samoosa"
+},
+{
+"date": "2026-12-06",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 2601,
+"paid": 2601,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-06",
+"supplier": "Fish / Water",
+"category": "Meat, fish & eggs",
+"bill": 680,
+"paid": 680,
+"due": 0,
+"bill_no": "520",
+"verify": "",
+"sheet_name": "Fish / Water"
+},
+{
+"date": "2026-12-06",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "Written as Waste / cooldrinks",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-06",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 950,
+"paid": 0,
+"due": 950,
+"bill_no": "950",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-06",
+"supplier": "Chicken",
+"category": "Meat, fish & eggs",
+"bill": 890,
+"paid": 0,
+"due": 890,
+"bill_no": "12900",
+"verify": "Paid entry 890 crossed out on the sheet; recorded unpaid (paid total 9591 supports 0).",
+"sheet_name": "Chicken"
+},
+{
+"date": "2026-12-06",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 1938,
+"paid": 0,
+"due": 1938,
+"bill_no": "5334",
+"verify": "Sheet 5334 vs ledger 5884; carries the 4 Dec 550 difference. Flagged.",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-06",
+"supplier": "Petrol / Fruits",
+"category": "Produce & batter",
+"bill": 500,
+"paid": 500,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Petrol / Fruits"
+},
+{
+"date": "2026-12-06",
+"supplier": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"bill": 1720,
+"paid": 1720,
+"due": 0,
+"bill_no": "3700",
+"verify": "",
+"sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-06",
+"supplier": "Beef",
+"category": "Meat, fish & eggs",
+"bill": 1080,
+"paid": 1080,
+"due": 0,
+"bill_no": "9130",
+"verify": "",
+"sheet_name": "Beef"
 }
 ],
 "due_payments": [
@@ -12788,26 +13041,46 @@
 "supplier": "Kallumakkai",
 "amount": 680,
 "notes": "Part payment of earlier kallumakkai due (2000 paid: 1320 today + 680 old due)"
+},
+{
+"date": "2026-12-06",
+"supplier": "Samoosa",
+"amount": 280,
+"notes": "Part payment of earlier samoosa due (500 paid: 220 today + 280 old due)"
+},
+{
+"date": "2026-12-06",
+"supplier": "Banana / Ice cream",
+"amount": 340,
+"notes": "Part payment of earlier banana / ice cream due (2060 paid: 1720 today + 340 old due)"
+},
+{
+"date": "2026-12-06",
+"supplier": "Beef",
+"amount": 2070,
+"notes": "Part payment of earlier beef due (3150 paid: 1080 today + 2070 old due)"
 }
 ],
-"grand_due": 53507,
+"grand_due": 54595,
 "supplier_due": {
-"Samoosa": 1095,
+"Samoosa": 815,
 "Fish / Water": 520,
+"Milk": 950,
 "Vegetable": 7561,
-"Chicken": 12010,
-"Snack": 3946,
+"Chicken": 12900,
+"Snack": 5884,
 "Kallumakkai": 2845,
 "Gas": 10290,
-"Banana / Ice cream": 4040,
-"Beef": 11200
+"Banana / Ice cream": 3700,
+"Beef": 9130
 },
 "warnings": [
 "2026-11-20: Banana / Ice cream paid 80 more than owed, held as a supplier credit",
 "20 Nov: estimated funding gap, calculated closing cash -1,049. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
 "21 Nov: estimated funding gap, calculated closing cash -1,584. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
 "3 Dec: estimated funding gap, calculated closing cash -1,979. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
-"5 Dec: estimated funding gap, calculated closing cash -2,267. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation."
+"5 Dec: estimated funding gap, calculated closing cash -2,267. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
+"6 Dec: estimated funding gap, calculated closing cash -1,503. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation."
 ],
 "unverified": []
 },

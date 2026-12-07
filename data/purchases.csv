@@ -248,3 +248,13 @@ date,supplier,category,bill,paid,due,bill_no,verify
 2026-12-05,Petrol / Fruits,Produce & batter,480,480,0,,
 2026-12-05,Banana / Ice cream,Snacks & ice cream,100,100,0,4040,
 2026-12-05,Beef,"Meat, fish & eggs",1080,0,1080,11200,
+2026-12-06,Samoosa,Snacks & ice cream,220,220,0,815,
+2026-12-06,Anadhi,Groceries,2601,2601,0,,
+2026-12-06,Fish / Water,"Meat, fish & eggs",680,680,0,520,
+2026-12-06,Room agreement / Waste,Utilities & misc,100,100,0,,Written as Waste / cooldrinks
+2026-12-06,Milk,Milk,950,0,950,950,
+2026-12-06,Chicken,"Meat, fish & eggs",890,0,890,12900,Paid entry 890 crossed out on the sheet; recorded unpaid (paid total 9591 supports 0).
+2026-12-06,Snack,Snacks & ice cream,1938,0,1938,5334,Sheet 5334 vs ledger 5884; carries the 4 Dec 550 difference. Flagged.
+2026-12-06,Petrol / Fruits,Produce & batter,500,500,0,,
+2026-12-06,Banana / Ice cream,Snacks & ice cream,1720,1720,0,3700,
+2026-12-06,Beef,"Meat, fish & eggs",1080,1080,0,9130,
