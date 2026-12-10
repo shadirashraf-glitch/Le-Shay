@@ -44,3 +44,5 @@ date,supplier,amount,notes
 2026-12-06,Samoosa,280,Part payment of earlier samoosa due (500 paid: 220 today + 280 old due)
 2026-12-06,Banana / Ice cream,340,Part payment of earlier banana / ice cream due (2060 paid: 1720 today + 340 old due)
 2026-12-06,Beef,2070,Part payment of earlier beef due (3150 paid: 1080 today + 2070 old due)
+2026-12-07,Samoosa,80,Part payment of earlier samoosa due (300 paid: 220 today + 80 old due)
+2026-12-07,Milk,950,Clears 6 Dec milk due (950 paid); today's 1275 bill unpaid
