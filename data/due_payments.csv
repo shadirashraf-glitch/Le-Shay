@@ -46,3 +46,7 @@ date,supplier,amount,notes
 2026-12-06,Beef,2070,Part payment of earlier beef due (3150 paid: 1080 today + 2070 old due)
 2026-12-07,Samoosa,80,Part payment of earlier samoosa due (300 paid: 220 today + 80 old due)
 2026-12-07,Milk,950,Clears 6 Dec milk due (950 paid); today's 1275 bill unpaid
+2026-12-08,Milk,1275,Clears 7 Dec milk due (1275 paid); today's 650 bill unpaid
+2026-12-08,Vegetable,2168,Part payment of earlier vegetable due (2950 paid: 782 today + 2168 old due)
+2026-12-08,Snack,1272,Part payment of earlier snack due (2500 paid: 1228 today + 1272 old due)
+2026-12-08,Kallumakkai,1505,Part payment of earlier kallumakkai due (2500 paid: 995 today + 1505 old due)
