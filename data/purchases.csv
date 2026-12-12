@@ -298,3 +298,13 @@ date,supplier,category,bill,paid,due,bill_no,verify
 2026-12-09,Petrol / Fruits,Produce & batter,535,535,0,,
 2026-12-09,Banana / Ice cream,Snacks & ice cream,300,300,0,3700,
 2026-12-09,Beef,"Meat, fish & eggs",1080,0,1080,11290,
+2026-12-10,Samoosa,Snacks & ice cream,220,0,220,675,Sheet balance 675 vs ledger 895 (675 + 220 unpaid). Flagged.
+2026-12-10,Anadhi,Groceries,1270,1270,0,,
+2026-12-10,Egg / Disposable / Handwash,"Meat, fish & eggs",380,380,0,,
+2026-12-10,Dosa mavu,Produce & batter,150,150,0,,
+2026-12-10,Room agreement / Waste,Utilities & misc,100,100,0,,Written as Waste / cooldrinks
+2026-12-10,Milk,Milk,780,0,780,780,
+2026-12-10,Vegetable,Produce & batter,571,0,571,7370,
+2026-12-10,Snack,Snacks & ice cream,1510,1510,0,6081,
+2026-12-10,Banana / Ice cream,Snacks & ice cream,100,100,0,3700,
+2026-12-10,Beef,"Meat, fish & eggs",1080,0,1080,12370,

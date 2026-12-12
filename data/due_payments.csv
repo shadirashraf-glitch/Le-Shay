@@ -52,3 +52,6 @@ date,supplier,amount,notes
 2026-12-08,Kallumakkai,1505,Part payment of earlier kallumakkai due (2500 paid: 995 today + 1505 old due)
 2026-12-09,Samoosa,280,Part payment of earlier samoosa due (500 paid: 220 today + 280 old due)
 2026-12-09,Gas,2580,Part payment of earlier gas due (7740 paid: 5160 today + 2580 old due)
+2026-12-10,Milk,650,Clears 9 Dec milk due (650 paid); today's 780 bill unpaid
+2026-12-10,Snack,913,Part payment of earlier snack due (2423 paid: 1510 today + 913 old due)
+2026-12-10,Kallumakkai,1539,Payment against earlier kallumakkai due; no kallumakkai purchased today
