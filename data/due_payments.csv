@@ -55,3 +55,28 @@ date,supplier,amount,notes
 2026-12-10,Milk,650,Clears 9 Dec milk due (650 paid); today's 780 bill unpaid
 2026-12-10,Snack,913,Part payment of earlier snack due (2423 paid: 1510 today + 913 old due)
 2026-12-10,Kallumakkai,1539,Payment against earlier kallumakkai due; no kallumakkai purchased today
+2026-12-11,Snack,1347,Payment against earlier snack due (2712 paid: 1365 today + 1347 old due)
+2026-12-11,Kallumakkai,136,Payment against earlier kallumakkai due (1300 paid: 1164 today + 136 old due)
+2026-12-11,Beef,4000,Payment against earlier beef due; none bought today
+2026-12-12,Samoosa,240,Payment against earlier samoosa due (460 paid: 220 today + 240 old due)
+2026-12-13,Milk,475,Payment against earlier milk due (1125 paid: 650 today + 475 old due)
+2026-12-14,Samoosa,220,Payment against earlier samoosa due (440 paid: 220 today + 220 old due)
+2026-12-14,Fish / Water,500,Payment against earlier fish / water due; none bought today
+2026-12-14,Vegetable,2585,Payment against earlier vegetable due (3200 paid: 615 today + 2585 old due)
+2026-12-14,Snack,1996,Payment against earlier snack due (3000 paid: 1004 today + 1996 old due)
+2026-12-16,Samoosa,220,Payment against earlier samoosa due (440 paid: 220 today + 220 old due)
+2026-12-16,Milk,260,Payment against earlier milk due (930 paid: 670 today + 260 old due)
+2026-12-16,Kallumakkai,1365,Payment against earlier kallumakkai due (1970 paid: 605 today + 1365 old due)
+2026-12-17,Snack,1460,Payment against earlier snack due (2560 paid: 1100 today + 1460 old due)
+2026-12-17,Beef,4000,Payment against earlier beef due; none bought today
+2026-12-18,Samoosa,220,Payment against earlier samoosa due (440 paid: 220 today + 220 old due)
+2026-12-18,Milk,390,Payment against earlier milk due (1320 paid: 930 today + 390 old due)
+2026-12-18,Snack,500,Payment against earlier snack due (1554 paid: 1054 today + 500 old due)
+2026-12-18,Kallumakkai,1079,Payment against earlier kallumakkai due (1684 paid: 605 today + 1079 old due)
+2026-12-18,Gas,7740,Payment against earlier gas due; none bought today
+2026-12-18,Banana / Ice cream,60,Payment against earlier banana / ice cream due (2000 paid: 1940 today + 60 old due)
+2026-12-19,Milk,150,Payment against earlier milk due (930 paid: 780 today + 150 old due)
+2026-12-19,Vegetable,500,Payment against earlier vegetable due (1538 paid: 1038 today + 500 old due)
+2026-12-19,Chicken,6962,Payment against earlier chicken due (7868 paid: 906 today + 6962 old due)
+2026-12-20,Snack,712,Payment against earlier snack due (1722 paid: 1010 today + 712 old due)
+2026-12-20,Kallumakkai,1143,Payment against earlier kallumakkai due (2025 paid: 882 today + 1143 old due)
