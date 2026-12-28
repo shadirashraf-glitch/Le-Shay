@@ -52,10 +52,20 @@ for x in [x for x in sdues if x["type"] == "Unpaid"]:
                                status="Settled" if st_ == x["amount"] else ("Part paid" if st_ else "Unpaid / Pending")))
 STAFF = [("staff_wages", "Daily staff wages", "Staff"), ("shop_rent", "Shop rent", "Rent"), ("gku_salary", "GKU salary", "GKU salary"),
          ("room_rent", "Room rent", "Room rent"), ("electricity", "Electricity", "Utilities & misc"), ("firoz_salary", "Firoz salary", "Firoz salary")]
+# Owner-approved sales exceptions, closed days, and advances from people other than the owner
+sexc = {r["date"]: r for r in rd("sales_exceptions.csv")}
+closed = {r["date"]: r for r in rd("closed_days.csv")}
+oadv = [dict(r, amount=I(r["amount"])) for r in rd("other_advances.csv")]
+if len({a["advance_id"] for a in oadv}) != len(oadv): sys.exit("RECONCILIATION FAILED: duplicate other_advances id")
 problems, warnings, grand, sup_due, prev_close, wage_due = [], [], 0, {}, None, 0
 for c in closing:
     d = c["date"]; k, j_, ct, tot = I(c["kitchen"]), I(c["juice"]), I(c["counter"]), I(c["total_sales"])
-    if k + j_ + ct != tot: problems.append(f"{d}: sections {k}+{j_}+{ct} != total {tot}")
+    ex = sexc.get(d)
+    if ex:
+        if I(ex["sections_total"]) != k + j_ + ct or I(ex["confirmed_total"]) != tot: problems.append(f"{d}: sales exception does not match the sheet")
+        warnings.append(f"{fmt(d)}: sales exception, total {tot:,} used, sections add to {k + j_ + ct:,}. {ex['reason']}")
+    elif k + j_ + ct != tot: problems.append(f"{d}: sections {k}+{j_}+{ct} != total {tot}")
+    if d in closed and (tot or any(p_["date"] == d for p_ in purch)): problems.append(f"{d}: marked closed but has sales or purchases")
     pl = [p for p in purch if p["date"] == d]
     for p in pl:
         if p["paid"] + p["due"] != p["bill"]: problems.append(f"{d} {p['supplier']}: paid+due != bill")
@@ -90,7 +100,9 @@ for c in closing:
     c.update(staff_paid=staff_paid, due_paid=sum(x["amount"] for x in paid_dues), grand_calc=grand, closing_calc=calc, cash_assumed=not c["cash_sales"].strip())
     if c["closing_cash"].strip() and I(c["closing_cash"]) != calc: warnings.append(f"{d}: closing cash on sheet {c['closing_cash']} vs formula {calc}")
     if calc < 0: warnings.append(f"{fmt(d)}: estimated funding gap, calculated closing cash {calc:,}. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.")
-    x = {"date": d, "sales": tot, "kitchen": k, "juice": j_, "period": "current"}
+    x = {"date": d, "sales": tot, "kitchen": None if (ex or d in closed) else k, "juice": None if (ex or d in closed) else j_, "period": "current"}
+    if d in closed: x["note"] = closed[d]["reason"]
+    elif ex: x["note"] = "sections do not add to the total; not used for the mix"
     sales.append(x)
     for p in pl:
         tag = "" if not p["due"] else (" · unpaid" if not p["paid"] else " · part unpaid")
@@ -104,14 +116,16 @@ for c in closing:
 for c in closing:
     oc = I(c["owner_cash"])
     recs = [a for a in rd("cash_advances.csv") if a["date"] == c["date"] and not a["source_transaction"] and not a.get("till_date")]
-    if oc != sum(int(a["amount"]) for a in recs): problems.append(f"{c['date']}: owner additional cash {oc} does not match advance records {sum(int(a['amount']) for a in recs)}")
+    other = sum(a["amount"] for a in oadv if a["date"] == c["date"])
+    c["other_cash"] = other
+    if oc != sum(int(a["amount"]) for a in recs) + other: problems.append(f"{c['date']}: additional cash {oc} does not match owner advances {sum(int(a['amount']) for a in recs)} + other advances {other}")
 for a in rd("cash_advances.csv"):
     if not a["source_transaction"] and not a.get("till_date") and not any(c["date"] == a["date"] for c in closing):
         problems.append(f"{a['advance_id']}: no daily closing sheet on {a['date']} to carry its owner cash")
 if problems: sys.exit("RECONCILIATION FAILED (daily closing): " + "; ".join(problems))
 for w in warnings: print("WARNING:", w)
 open_items = [dict(r, amount=I(r["amount"])) for r in rd("open_items.csv")]
-current = {"supplier_adjustments": sadj, "adj_total": sum(x["amount"] for x in sadj), "staff_dues": sdues, "staff_payables": payables_staff, "staff_due": wage_due, "open_items": open_items, "from": CUR_FROM, "closing": closing, "purchases": purch, "due_payments": duepay, "grand_due": grand,
+current = {"closed_days": list(closed.values()), "sales_exceptions": list(sexc.values()), "other_advances": oadv, "other_adv_total": sum(a["amount"] for a in oadv), "supplier_adjustments": sadj, "adj_total": sum(x["amount"] for x in sadj), "staff_dues": sdues, "staff_payables": payables_staff, "staff_due": wage_due, "open_items": open_items, "from": CUR_FROM, "closing": closing, "purchases": purch, "due_payments": duepay, "grand_due": grand,
            "supplier_due": {k: v for k, v in sup_due.items() if v}, "warnings": warnings,
            "unverified": sorted({p["supplier"] for p in purch if (p.get("verify") or "").startswith("UNVERIFIED")})}
 

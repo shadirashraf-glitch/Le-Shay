@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T19:55+00:00",
+"updated": "2026-12-28T20:05+00:00",
 "sales": [
 {
 "date": "2026-09-28",
@@ -475,6 +475,58 @@
 "kitchen": 5520,
 "juice": 2010,
 "period": "current"
+},
+{
+"date": "2026-12-21",
+"sales": 12890,
+"kitchen": null,
+"juice": null,
+"period": "current",
+"note": "sections do not add to the total; not used for the mix"
+},
+{
+"date": "2026-12-22",
+"sales": 14480,
+"kitchen": 3830,
+"juice": 1510,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"sales": 13910,
+"kitchen": 4785,
+"juice": 1570,
+"period": "current"
+},
+{
+"date": "2026-12-24",
+"sales": 0,
+"kitchen": null,
+"juice": null,
+"period": "current",
+"note": "Closed for maintenance"
+},
+{
+"date": "2026-12-25",
+"sales": 11430,
+"kitchen": 2550,
+"juice": 1195,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"sales": 11680,
+"kitchen": 4380,
+"juice": 1430,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"sales": 12850,
+"kitchen": null,
+"juice": null,
+"period": "current",
+"note": "sections do not add to the total; not used for the mix"
 }
 ],
 "expenses": [
@@ -7620,6 +7672,692 @@
 "category": "Room rent",
 "amount": 535,
 "period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Samoosa",
+"category": "Snacks & ice cream",
+"amount": 220,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 1385,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Dosa mavu",
+"category": "Produce & batter",
+"amount": 200,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Fish / Water",
+"category": "Meat, fish & eggs",
+"amount": 330,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 500,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Milk",
+"category": "Milk",
+"amount": 780,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Vegetable · unpaid",
+"category": "Produce & batter",
+"amount": 590,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Chicken · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 996,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Snack · unpaid",
+"category": "Snacks & ice cream",
+"amount": 930,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Kallumakkai · unpaid",
+"category": "Snacks & ice cream",
+"amount": 828,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Petrol / Fruits",
+"category": "Produce & batter",
+"amount": 740,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Beef · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 1080,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 5050,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-21",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Samoosa · unpaid",
+"category": "Snacks & ice cream",
+"amount": 220,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 1108,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"amount": 270,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Dosa mavu",
+"category": "Produce & batter",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Milk · part unpaid",
+"category": "Milk",
+"amount": 930,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Vegetable",
+"category": "Produce & batter",
+"amount": 648,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Snack · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1030,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Kallumakkai · unpaid",
+"category": "Snacks & ice cream",
+"amount": 804,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Gas",
+"category": "Gas",
+"amount": 2580,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"amount": 300,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Beef",
+"category": "Meat, fish & eggs",
+"amount": 1080,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 5050,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-22",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Samoosa",
+"category": "Snacks & ice cream",
+"amount": 220,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 2192,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"amount": 200,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Dosa mavu",
+"category": "Produce & batter",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Fish / Water",
+"category": "Meat, fish & eggs",
+"amount": 500,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Milk",
+"category": "Milk",
+"amount": 780,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Vegetable · unpaid",
+"category": "Produce & batter",
+"amount": 490,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Chicken · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 1028,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Snack",
+"category": "Snacks & ice cream",
+"amount": 950,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Kallumakkai · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1105,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Petrol / Fruits",
+"category": "Produce & batter",
+"amount": 300,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"amount": 500,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Beef",
+"category": "Meat, fish & eggs",
+"amount": 1080,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 4700,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-23",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Samoosa · unpaid",
+"category": "Snacks & ice cream",
+"amount": 220,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 1456,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"amount": 430,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Dosa mavu",
+"category": "Produce & batter",
+"amount": 200,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Fish / Water",
+"category": "Meat, fish & eggs",
+"amount": 480,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Vegetable · unpaid",
+"category": "Produce & batter",
+"amount": 580,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Milk · part unpaid",
+"category": "Milk",
+"amount": 930,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Snack · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1170,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Kallumakkai · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1365,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Petrol / Fruits",
+"category": "Produce & batter",
+"amount": 520,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"amount": 200,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Beef · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 1080,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 4700,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-25",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 511,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"amount": 285,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Dosa mavu",
+"category": "Produce & batter",
+"amount": 200,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Fish / Water",
+"category": "Meat, fish & eggs",
+"amount": 980,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Milk",
+"category": "Milk",
+"amount": 780,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Vegetable",
+"category": "Produce & batter",
+"amount": 1035,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Chicken · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 1025,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Snack",
+"category": "Snacks & ice cream",
+"amount": 860,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Kallumakkai",
+"category": "Snacks & ice cream",
+"amount": 1195,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Gas",
+"category": "Gas",
+"amount": 5160,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Petrol / Fruits",
+"category": "Produce & batter",
+"amount": 680,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Beef · unpaid",
+"category": "Meat, fish & eggs",
+"amount": 1080,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 4700,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-26",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Samoosa",
+"category": "Snacks & ice cream",
+"amount": 220,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Anadhi",
+"category": "Groceries",
+"amount": 1490,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"amount": 200,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Fish / Water",
+"category": "Meat, fish & eggs",
+"amount": 640,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Room agreement / Waste",
+"category": "Utilities & misc",
+"amount": 100,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Milk · unpaid",
+"category": "Milk",
+"amount": 670,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Snack · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1218,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Kallumakkai · unpaid",
+"category": "Snacks & ice cream",
+"amount": 1195,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Petrol / Fruits",
+"category": "Produce & batter",
+"amount": 300,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Daily staff wages",
+"category": "Staff",
+"amount": 5200,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Shop rent",
+"category": "Rent",
+"amount": 800,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "GKU salary",
+"category": "GKU salary",
+"amount": 350,
+"period": "current"
+},
+{
+"date": "2026-12-27",
+"item": "Room rent",
+"category": "Room rent",
+"amount": 535,
+"period": "current"
 }
 ],
 "preopening": [
@@ -10698,6 +11436,38 @@
 }
 ],
 "current": {
+"closed_days": [
+{
+"date": "2026-12-24",
+"reason": "Closed for maintenance"
+}
+],
+"sales_exceptions": [
+{
+"date": "2026-12-21",
+"sections_total": "11820",
+"confirmed_total": "12890",
+"reason": "Owner instructed to use the handwritten total; sections (3670 + 1210 + 6940) left as written. 1070 section-to-total difference is an owner-approved exception."
+},
+{
+"date": "2026-12-27",
+"sections_total": "0",
+"confirmed_total": "12850",
+"reason": "Sales sections not written on the sheet; total 12850 used."
+}
+],
+"other_advances": [
+{
+"advance_id": "GKA-001",
+"date": "2026-12-22",
+"provided_by": "GKU",
+"amount": 20000,
+"classification": "GKU operational cash advance",
+"repayment_status": "Unconfirmed",
+"notes": "Written on the 22 Dec sheet as Owner Additional Cash 20000 (GKU). Owner confirmed it is an advance from GKU, not owner funding. Repayment terms not documented."
+}
+],
+"other_adv_total": 20000,
 "supplier_adjustments": [
 {
 "adj_id": "ADJ-001",
@@ -10836,8 +11606,8 @@
 "date": "2026-12-10",
 "item": "Samoosa balance difference (sheet 675 vs ledger 895)",
 "amount": 220,
-"status": "Needs confirmation",
-"notes": "Ledger: 9 Dec samoosa due 675 + 10 Dec bill 220 unpaid = 895. Sheet shows 220 in the due column but carries the balance at 675. Sheet grand due 57630 vs ledger 57850. Dashboard uses 895; no adjustment made. Ask GKU to carry 895 for samoosa on the 11 Dec sheet."
+"status": "Resolved",
+"notes": "Ledger: 9 Dec samoosa due 675 + 10 Dec bill 220 unpaid = 895. Sheet shows 220 in the due column but carries the balance at 675. Sheet grand due 57630 vs ledger 57850. Dashboard uses 895; no adjustment made. Ask GKU to carry 895 for samoosa on the 11 Dec sheet. Resolved 11 Dec: GKU carried samoosa at 895 (ledger) on the 11 Dec sheet."
 },
 {
 "date": "2026-12-14",
@@ -10866,6 +11636,13 @@
 "amount": 500,
 "status": "Needs confirmation",
 "notes": "Wages written 7550 with salary due falling 1100 to 600; recorded as 7050 wages + 500 against SAL-001. Confirm with GKU."
+},
+{
+"date": "2026-12-21",
+"item": "21 Dec petrol / fruits read as 740 (written 7740)",
+"amount": 7000,
+"status": "Needs confirmation",
+"notes": "Sheet shows 7740 bill and 7740 paid on the petrol / fruits line, but its bill total 8579 and paid total 5085 only work with 740. Recorded 740; no supplier balance or cash effect if bill and paid are equal."
 }
 ],
 "from": "2026-11-16",
@@ -10902,7 +11679,8 @@
 "due_paid": 0,
 "grand_calc": 8116,
 "closing_calc": 5320,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-17",
@@ -10936,7 +11714,8 @@
 "due_paid": 3261,
 "grand_calc": 7723,
 "closing_calc": 4128,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-18",
@@ -10970,7 +11749,8 @@
 "due_paid": 0,
 "grand_calc": 12684,
 "closing_calc": 4868,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-19",
@@ -11004,7 +11784,8 @@
 "due_paid": 780,
 "grand_calc": 16704,
 "closing_calc": 2264,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-20",
@@ -11038,7 +11819,8 @@
 "due_paid": 220,
 "grand_calc": 19115,
 "closing_calc": -1049,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-21",
@@ -11072,7 +11854,8 @@
 "due_paid": 410,
 "grand_calc": 26393,
 "closing_calc": -1584,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-22",
@@ -11106,7 +11889,8 @@
 "due_paid": 0,
 "grand_calc": 27420,
 "closing_calc": 5773,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-23",
@@ -11140,7 +11924,8 @@
 "due_paid": 1774,
 "grand_calc": 34351,
 "closing_calc": 1654,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-24",
@@ -11174,7 +11959,8 @@
 "due_paid": 2168,
 "grand_calc": 37127,
 "closing_calc": 4541,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-25",
@@ -11208,7 +11994,8 @@
 "due_paid": 1570,
 "grand_calc": 39599,
 "closing_calc": 1767,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-26",
@@ -11242,7 +12029,8 @@
 "due_paid": 1464,
 "grand_calc": 46804,
 "closing_calc": 3924,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-27",
@@ -11276,7 +12064,8 @@
 "due_paid": 5360,
 "grand_calc": 46169,
 "closing_calc": 7329,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-28",
@@ -11310,7 +12099,8 @@
 "due_paid": 2487,
 "grand_calc": 48162,
 "closing_calc": 4049,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-29",
@@ -11344,7 +12134,8 @@
 "due_paid": 3720,
 "grand_calc": 47262,
 "closing_calc": 5763,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-11-30",
@@ -11378,7 +12169,8 @@
 "due_paid": 3586,
 "grand_calc": 47531,
 "closing_calc": 981,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-01",
@@ -11412,7 +12204,8 @@
 "due_paid": 3169,
 "grand_calc": 51462,
 "closing_calc": 9899,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-02",
@@ -11446,7 +12239,8 @@
 "due_paid": 4845,
 "grand_calc": 49627,
 "closing_calc": 3227,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-03",
@@ -11480,7 +12274,8 @@
 "due_paid": 1349,
 "grand_calc": 52438,
 "closing_calc": -1979,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-04",
@@ -11514,7 +12309,8 @@
 "due_paid": 1950,
 "grand_calc": 52993,
 "closing_calc": 1509,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-05",
@@ -11548,7 +12344,8 @@
 "due_paid": 4006,
 "grand_calc": 53507,
 "closing_calc": -2267,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-06",
@@ -11582,7 +12379,8 @@
 "due_paid": 2690,
 "grand_calc": 54595,
 "closing_calc": -1503,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-07",
@@ -11616,7 +12414,8 @@
 "due_paid": 1030,
 "grand_calc": 60180,
 "closing_calc": 796,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-08",
@@ -11650,7 +12449,8 @@
 "due_paid": 6220,
 "grand_calc": 56110,
 "closing_calc": 13651,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-09",
@@ -11684,7 +12484,8 @@
 "due_paid": 2860,
 "grand_calc": 58301,
 "closing_calc": 5186,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-10",
@@ -11718,7 +12519,8 @@
 "due_paid": 3102,
 "grand_calc": 57850,
 "closing_calc": 2684,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-11",
@@ -11752,7 +12554,8 @@
 "due_paid": 5483,
 "grand_calc": 53673,
 "closing_calc": 987,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-12",
@@ -11786,7 +12589,8 @@
 "due_paid": 240,
 "grand_calc": 58628,
 "closing_calc": -1487,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-13",
@@ -11820,7 +12624,8 @@
 "due_paid": 475,
 "grand_calc": 62184,
 "closing_calc": -1874,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-14",
@@ -11854,7 +12659,8 @@
 "due_paid": 5301,
 "grand_calc": 60209,
 "closing_calc": -4659,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-15",
@@ -11888,7 +12694,8 @@
 "due_paid": 0,
 "grand_calc": 65318,
 "closing_calc": -1750,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-16",
@@ -11922,7 +12729,8 @@
 "due_paid": 1845,
 "grand_calc": 72498,
 "closing_calc": -4280,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-17",
@@ -11956,7 +12764,8 @@
 "due_paid": 5460,
 "grand_calc": 68882,
 "closing_calc": -4164,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-18",
@@ -11990,7 +12799,8 @@
 "due_paid": 9989,
 "grand_calc": 61623,
 "closing_calc": 4963,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-19",
@@ -12024,7 +12834,8 @@
 "due_paid": 7612,
 "grand_calc": 60211,
 "closing_calc": 1105,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
 },
 {
 "date": "2026-12-20",
@@ -12058,7 +12869,253 @@
 "due_paid": 1855,
 "grand_calc": 59580,
 "closing_calc": 2605,
-"cash_assumed": true
+"cash_assumed": true,
+"other_cash": 0
+},
+{
+"date": "2026-12-21",
+"kitchen": "3670",
+"juice": "1210",
+"counter": "6940",
+"total_sales": "12890",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "2605",
+"owner_cash": "",
+"closing_cash": "3675",
+"staff_count": "7",
+"staff_wages": "5050",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "8579",
+"paid_total": "5085",
+"due_total": "3494",
+"grand_due": "63074",
+"checked_by_gku": "",
+"notes": "Sheet opening 2694 corrected to 2605 (20 Dec closing); sheet closing 3764. Owner confirmed total sales 12890; sections (3670 + 1210 + 6940 = 11820) left as written, 1070 difference is an owner-approved exception. Petrol / fruits written 7740 / 7740 but the sheet totals (8579 / 5085) only work with 740; recorded 740. Samoosa on the sheet is 440 higher (14 Dec payment not deducted). Room rent 535 in the electricity box. Cash sales blank.",
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 600,
+"staff_paid": 6735,
+"due_paid": 930,
+"grand_calc": 63074,
+"closing_calc": 3675,
+"cash_assumed": true,
+"other_cash": 0
+},
+{
+"date": "2026-12-22",
+"kitchen": "3830",
+"juice": "1510",
+"counter": "9140",
+"total_sales": "14480",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "3675",
+"owner_cash": "20000",
+"closing_cash": "19002",
+"staff_count": "7",
+"staff_wages": "5050",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "9170",
+"paid_total": "12418",
+"due_total": "-3248",
+"grand_due": "59826",
+"checked_by_gku": "",
+"notes": "Sheet opening 3764 corrected to 3675; sheet closing 19091. Additional cash 20000 written as Owner Additional Cash (GKU): recorded as GKA-001, a GKU operational cash advance, not owner funding. Milk paid written over; 780 per the sheet balance. Samoosa on the sheet is 440 higher (14 Dec payment not deducted). Room rent 535 in the electricity box. Cash sales blank.",
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 600,
+"staff_paid": 6735,
+"due_paid": 5452,
+"grand_calc": 59826,
+"closing_calc": 19002,
+"cash_assumed": true,
+"other_cash": 20000
+},
+{
+"date": "2026-12-23",
+"kitchen": "4785",
+"juice": "1570",
+"counter": "7555",
+"total_sales": "13910",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "19002",
+"owner_cash": "",
+"closing_cash": "15755",
+"staff_count": "6",
+"staff_wages": "4700",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "9545",
+"paid_total": "10772",
+"due_total": "-1227",
+"grand_due": "58599",
+"checked_by_gku": "",
+"notes": "Sheet opening 19091 corrected to 19002; sheet closing 15844. Samoosa on the sheet is 440 higher (14 Dec payment not deducted). Room rent 535 in the electricity box. Cash sales blank.",
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 600,
+"staff_paid": 6385,
+"due_paid": 3850,
+"grand_calc": 58599,
+"closing_calc": 15755,
+"cash_assumed": true,
+"other_cash": 0
+},
+{
+"date": "2026-12-24",
+"kitchen": "",
+"juice": "",
+"counter": "",
+"total_sales": "0",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "15755",
+"owner_cash": "",
+"closing_cash": "15755",
+"staff_count": "",
+"staff_wages": "",
+"shop_rent": "",
+"gku_salary": "",
+"room_rent": "",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "0",
+"paid_total": "0",
+"due_total": "0",
+"grand_due": "58599",
+"checked_by_gku": "",
+"notes": "CLOSED FOR MAINTENANCE. No sheet, no sales, purchases, payments or wages. Cash and supplier balances carried forward unchanged. No maintenance cost recorded.",
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 600,
+"staff_paid": 0,
+"due_paid": 0,
+"grand_calc": 58599,
+"closing_calc": 15755,
+"cash_assumed": true,
+"other_cash": 0
+},
+{
+"date": "2026-12-25",
+"kitchen": "2550",
+"juice": "1195",
+"counter": "7685",
+"total_sales": "11430",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "15755",
+"owner_cash": "",
+"closing_cash": "16634",
+"staff_count": "",
+"staff_wages": "4700",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "8731",
+"paid_total": "4166",
+"due_total": "4565",
+"grand_due": "63164",
+"checked_by_gku": "",
+"notes": "Sheet opening 15844 corrected to 15755; sheet closing 16723. Staff count blank. Samoosa on the sheet is 440 higher (14 Dec payment not deducted). Room rent 535 in the electricity box. Cash sales blank.",
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 600,
+"staff_paid": 6385,
+"due_paid": 0,
+"grand_calc": 63164,
+"closing_calc": 16634,
+"cash_assumed": true,
+"other_cash": 0
+},
+{
+"date": "2026-12-26",
+"kitchen": "4380",
+"juice": "1430",
+"counter": "5870",
+"total_sales": "11680",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "16634",
+"owner_cash": "",
+"closing_cash": "6391",
+"staff_count": "6",
+"staff_wages": "4700",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "13991",
+"paid_total": "15538",
+"due_total": "-1547",
+"grand_due": "61617",
+"checked_by_gku": "",
+"notes": "Sheet opening 16723 corrected to 16634; sheet closing 6480. Samoosa on the sheet is 440 higher (14 Dec payment not deducted). Room rent 535 in the electricity box. Cash sales blank.",
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 600,
+"staff_paid": 6385,
+"due_paid": 3652,
+"grand_calc": 61617,
+"closing_calc": 6391,
+"cash_assumed": true,
+"other_cash": 0
+},
+{
+"date": "2026-12-27",
+"kitchen": "",
+"juice": "",
+"counter": "",
+"total_sales": "12850",
+"cash_sales": "",
+"digital_sales": "",
+"opening_cash": "6391",
+"owner_cash": "",
+"closing_cash": "8736",
+"staff_count": "7",
+"staff_wages": "5200",
+"shop_rent": "800",
+"gku_salary": "350",
+"room_rent": "535",
+"electricity": "",
+"firoz_salary": "",
+"bills_total": "6033",
+"paid_total": "3620",
+"due_total": "2413",
+"grand_due": "64030",
+"checked_by_gku": "",
+"notes": "Sheet opening 6480 corrected to 6391; sheet closing 8825. Sales sections not written; total 12850 used. 200 entry on the Egg / Disposable line (Dosa line blank). Samoosa on the sheet is 440 higher (14 Dec payment not deducted). Room rent 535 in the electricity box. Cash sales blank.",
+"into_till": 0,
+"wage_due_added": 0,
+"wage_due_paid": 0,
+"wage_due": 600,
+"staff_paid": 6885,
+"due_paid": 670,
+"grand_calc": 64030,
+"closing_calc": 8736,
+"cash_assumed": true,
+"other_cash": 0
 }
 ],
 "purchases": [
@@ -16736,6 +17793,820 @@
 "bill_no": "3640",
 "verify": "",
 "sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-21",
+"supplier": "Samoosa",
+"category": "Snacks & ice cream",
+"bill": 220,
+"paid": 220,
+"due": 0,
+"bill_no": "1095",
+"verify": "Sheet balance 1095; ledger lower by 440 (14 Dec samoosa payment not deducted on sheet).",
+"sheet_name": "Samoosa"
+},
+{
+"date": "2026-12-21",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 1385,
+"paid": 1385,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-21",
+"supplier": "Dosa mavu",
+"category": "Produce & batter",
+"bill": 200,
+"paid": 200,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Dosa mavu"
+},
+{
+"date": "2026-12-21",
+"supplier": "Fish / Water",
+"category": "Meat, fish & eggs",
+"bill": 330,
+"paid": 330,
+"due": 0,
+"bill_no": "1090",
+"verify": "",
+"sheet_name": "Fish / Water"
+},
+{
+"date": "2026-12-21",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 500,
+"paid": 500,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-21",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 780,
+"paid": 780,
+"due": 0,
+"bill_no": "780",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-21",
+"supplier": "Vegetable",
+"category": "Produce & batter",
+"bill": 590,
+"paid": 0,
+"due": 590,
+"bill_no": "8732",
+"verify": "",
+"sheet_name": "Vegetable"
+},
+{
+"date": "2026-12-21",
+"supplier": "Chicken",
+"category": "Meat, fish & eggs",
+"bill": 996,
+"paid": 0,
+"due": 996,
+"bill_no": "15662",
+"verify": "",
+"sheet_name": "Chicken"
+},
+{
+"date": "2026-12-21",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 930,
+"paid": 0,
+"due": 930,
+"bill_no": "7191",
+"verify": "",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-21",
+"supplier": "Kallumakkai",
+"category": "Snacks & ice cream",
+"bill": 828,
+"paid": 0,
+"due": 828,
+"bill_no": "4604",
+"verify": "",
+"sheet_name": "Kallumakkai"
+},
+{
+"date": "2026-12-21",
+"supplier": "Petrol / Fruits",
+"category": "Produce & batter",
+"bill": 740,
+"paid": 740,
+"due": 0,
+"bill_no": "",
+"verify": "Written 7740 / 7740; 740 used so the line items match the sheet totals 8579 / 5085.",
+"sheet_name": "Petrol / Fruits"
+},
+{
+"date": "2026-12-21",
+"supplier": "Beef",
+"category": "Meat, fish & eggs",
+"bill": 1080,
+"paid": 0,
+"due": 1080,
+"bill_no": "13010",
+"verify": "",
+"sheet_name": "Beef"
+},
+{
+"date": "2026-12-22",
+"supplier": "Samoosa",
+"category": "Snacks & ice cream",
+"bill": 220,
+"paid": 0,
+"due": 220,
+"bill_no": "1315",
+"verify": "Sheet balance 1315; ledger lower by 440 (14 Dec samoosa payment not deducted on sheet).",
+"sheet_name": "Samoosa"
+},
+{
+"date": "2026-12-22",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 1108,
+"paid": 1108,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-22",
+"supplier": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"bill": 270,
+"paid": 270,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Egg / Disposable / Handwash"
+},
+{
+"date": "2026-12-22",
+"supplier": "Dosa mavu",
+"category": "Produce & batter",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Dosa mavu"
+},
+{
+"date": "2026-12-22",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-22",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 930,
+"paid": 780,
+"due": 150,
+"bill_no": "930",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-22",
+"supplier": "Vegetable",
+"category": "Produce & batter",
+"bill": 648,
+"paid": 648,
+"due": 0,
+"bill_no": "7380",
+"verify": "",
+"sheet_name": "Vegetable"
+},
+{
+"date": "2026-12-22",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 1030,
+"paid": 0,
+"due": 1030,
+"bill_no": "8221",
+"verify": "",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-22",
+"supplier": "Kallumakkai",
+"category": "Snacks & ice cream",
+"bill": 804,
+"paid": 0,
+"due": 804,
+"bill_no": "5408",
+"verify": "",
+"sheet_name": "Kallumakkai"
+},
+{
+"date": "2026-12-22",
+"supplier": "Gas",
+"category": "Gas",
+"bill": 2580,
+"paid": 2580,
+"due": 0,
+"bill_no": "5130",
+"verify": "",
+"sheet_name": "Gas"
+},
+{
+"date": "2026-12-22",
+"supplier": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"bill": 300,
+"paid": 300,
+"due": 0,
+"bill_no": "3640",
+"verify": "",
+"sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-22",
+"supplier": "Beef",
+"category": "Meat, fish & eggs",
+"bill": 1080,
+"paid": 1080,
+"due": 0,
+"bill_no": "11490",
+"verify": "",
+"sheet_name": "Beef"
+},
+{
+"date": "2026-12-23",
+"supplier": "Samoosa",
+"category": "Snacks & ice cream",
+"bill": 220,
+"paid": 220,
+"due": 0,
+"bill_no": "1095",
+"verify": "Sheet balance 1095; ledger lower by 440 (14 Dec samoosa payment not deducted on sheet).",
+"sheet_name": "Samoosa"
+},
+{
+"date": "2026-12-23",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 2192,
+"paid": 2192,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-23",
+"supplier": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"bill": 200,
+"paid": 200,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Egg / Disposable / Handwash"
+},
+{
+"date": "2026-12-23",
+"supplier": "Dosa mavu",
+"category": "Produce & batter",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Dosa mavu"
+},
+{
+"date": "2026-12-23",
+"supplier": "Fish / Water",
+"category": "Meat, fish & eggs",
+"bill": 500,
+"paid": 500,
+"due": 0,
+"bill_no": "1090",
+"verify": "",
+"sheet_name": "Fish / Water"
+},
+{
+"date": "2026-12-23",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-23",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 780,
+"paid": 780,
+"due": 0,
+"bill_no": "780",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-23",
+"supplier": "Vegetable",
+"category": "Produce & batter",
+"bill": 490,
+"paid": 0,
+"due": 490,
+"bill_no": "7870",
+"verify": "",
+"sheet_name": "Vegetable"
+},
+{
+"date": "2026-12-23",
+"supplier": "Chicken",
+"category": "Meat, fish & eggs",
+"bill": 1028,
+"paid": 0,
+"due": 1028,
+"bill_no": "16690",
+"verify": "",
+"sheet_name": "Chicken"
+},
+{
+"date": "2026-12-23",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 950,
+"paid": 950,
+"due": 0,
+"bill_no": "6761",
+"verify": "",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-23",
+"supplier": "Kallumakkai",
+"category": "Snacks & ice cream",
+"bill": 1105,
+"paid": 0,
+"due": 1105,
+"bill_no": "6513",
+"verify": "",
+"sheet_name": "Kallumakkai"
+},
+{
+"date": "2026-12-23",
+"supplier": "Petrol / Fruits",
+"category": "Produce & batter",
+"bill": 300,
+"paid": 300,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Petrol / Fruits"
+},
+{
+"date": "2026-12-23",
+"supplier": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"bill": 500,
+"paid": 500,
+"due": 0,
+"bill_no": "3640",
+"verify": "",
+"sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-23",
+"supplier": "Beef",
+"category": "Meat, fish & eggs",
+"bill": 1080,
+"paid": 1080,
+"due": 0,
+"bill_no": "9470",
+"verify": "",
+"sheet_name": "Beef"
+},
+{
+"date": "2026-12-25",
+"supplier": "Samoosa",
+"category": "Snacks & ice cream",
+"bill": 220,
+"paid": 0,
+"due": 220,
+"bill_no": "1315",
+"verify": "Sheet balance 1315; ledger lower by 440 (14 Dec samoosa payment not deducted on sheet).",
+"sheet_name": "Samoosa"
+},
+{
+"date": "2026-12-25",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 1456,
+"paid": 1456,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-25",
+"supplier": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"bill": 430,
+"paid": 430,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Egg / Disposable / Handwash"
+},
+{
+"date": "2026-12-25",
+"supplier": "Dosa mavu",
+"category": "Produce & batter",
+"bill": 200,
+"paid": 200,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Dosa mavu"
+},
+{
+"date": "2026-12-25",
+"supplier": "Fish / Water",
+"category": "Meat, fish & eggs",
+"bill": 480,
+"paid": 480,
+"due": 0,
+"bill_no": "1090",
+"verify": "",
+"sheet_name": "Fish / Water"
+},
+{
+"date": "2026-12-25",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-25",
+"supplier": "Vegetable",
+"category": "Produce & batter",
+"bill": 580,
+"paid": 0,
+"due": 580,
+"bill_no": "8450",
+"verify": "",
+"sheet_name": "Vegetable"
+},
+{
+"date": "2026-12-25",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 930,
+"paid": 780,
+"due": 150,
+"bill_no": "930",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-25",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 1170,
+"paid": 0,
+"due": 1170,
+"bill_no": "7931",
+"verify": "",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-25",
+"supplier": "Kallumakkai",
+"category": "Snacks & ice cream",
+"bill": 1365,
+"paid": 0,
+"due": 1365,
+"bill_no": "7878",
+"verify": "",
+"sheet_name": "Kallumakkai"
+},
+{
+"date": "2026-12-25",
+"supplier": "Petrol / Fruits",
+"category": "Produce & batter",
+"bill": 520,
+"paid": 520,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Petrol / Fruits"
+},
+{
+"date": "2026-12-25",
+"supplier": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"bill": 200,
+"paid": 200,
+"due": 0,
+"bill_no": "3640",
+"verify": "",
+"sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-25",
+"supplier": "Beef",
+"category": "Meat, fish & eggs",
+"bill": 1080,
+"paid": 0,
+"due": 1080,
+"bill_no": "10550",
+"verify": "",
+"sheet_name": "Beef"
+},
+{
+"date": "2026-12-26",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 511,
+"paid": 511,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-26",
+"supplier": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"bill": 285,
+"paid": 285,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Egg / Disposable / Handwash"
+},
+{
+"date": "2026-12-26",
+"supplier": "Dosa mavu",
+"category": "Produce & batter",
+"bill": 200,
+"paid": 200,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Dosa mavu"
+},
+{
+"date": "2026-12-26",
+"supplier": "Fish / Water",
+"category": "Meat, fish & eggs",
+"bill": 980,
+"paid": 980,
+"due": 0,
+"bill_no": "1090",
+"verify": "",
+"sheet_name": "Fish / Water"
+},
+{
+"date": "2026-12-26",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-26",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 780,
+"paid": 780,
+"due": 0,
+"bill_no": "780",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-26",
+"supplier": "Vegetable",
+"category": "Produce & batter",
+"bill": 1035,
+"paid": 1035,
+"due": 0,
+"bill_no": "7142",
+"verify": "",
+"sheet_name": "Vegetable"
+},
+{
+"date": "2026-12-26",
+"supplier": "Chicken",
+"category": "Meat, fish & eggs",
+"bill": 1025,
+"paid": 0,
+"due": 1025,
+"bill_no": "17715",
+"verify": "",
+"sheet_name": "Chicken"
+},
+{
+"date": "2026-12-26",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 860,
+"paid": 860,
+"due": 0,
+"bill_no": "6621",
+"verify": "",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-26",
+"supplier": "Kallumakkai",
+"category": "Snacks & ice cream",
+"bill": 1195,
+"paid": 1195,
+"due": 0,
+"bill_no": "6994",
+"verify": "",
+"sheet_name": "Kallumakkai"
+},
+{
+"date": "2026-12-26",
+"supplier": "Gas",
+"category": "Gas",
+"bill": 5160,
+"paid": 5160,
+"due": 0,
+"bill_no": "5130",
+"verify": "",
+"sheet_name": "Gas"
+},
+{
+"date": "2026-12-26",
+"supplier": "Petrol / Fruits",
+"category": "Produce & batter",
+"bill": 680,
+"paid": 680,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Petrol / Fruits"
+},
+{
+"date": "2026-12-26",
+"supplier": "Banana / Ice cream",
+"category": "Snacks & ice cream",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "3640",
+"verify": "",
+"sheet_name": "Banana / Ice cream"
+},
+{
+"date": "2026-12-26",
+"supplier": "Beef",
+"category": "Meat, fish & eggs",
+"bill": 1080,
+"paid": 0,
+"due": 1080,
+"bill_no": "11630",
+"verify": "",
+"sheet_name": "Beef"
+},
+{
+"date": "2026-12-27",
+"supplier": "Samoosa",
+"category": "Snacks & ice cream",
+"bill": 220,
+"paid": 220,
+"due": 0,
+"bill_no": "1095",
+"verify": "Sheet balance 1095; ledger lower by 440 (14 Dec samoosa payment not deducted on sheet).",
+"sheet_name": "Samoosa"
+},
+{
+"date": "2026-12-27",
+"supplier": "Anadhi",
+"category": "Groceries",
+"bill": 1490,
+"paid": 1490,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Anadhi"
+},
+{
+"date": "2026-12-27",
+"supplier": "Egg / Disposable / Handwash",
+"category": "Meat, fish & eggs",
+"bill": 200,
+"paid": 200,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Egg / Disposable / Handwash"
+},
+{
+"date": "2026-12-27",
+"supplier": "Fish / Water",
+"category": "Meat, fish & eggs",
+"bill": 640,
+"paid": 640,
+"due": 0,
+"bill_no": "640",
+"verify": "",
+"sheet_name": "Fish / Water"
+},
+{
+"date": "2026-12-27",
+"supplier": "Room agreement / Waste",
+"category": "Utilities & misc",
+"bill": 100,
+"paid": 100,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Room agreement / Waste"
+},
+{
+"date": "2026-12-27",
+"supplier": "Milk",
+"category": "Milk",
+"bill": 670,
+"paid": 0,
+"due": 670,
+"bill_no": "1450",
+"verify": "",
+"sheet_name": "Milk"
+},
+{
+"date": "2026-12-27",
+"supplier": "Snack",
+"category": "Snacks & ice cream",
+"bill": 1218,
+"paid": 0,
+"due": 1218,
+"bill_no": "7839",
+"verify": "",
+"sheet_name": "Snack"
+},
+{
+"date": "2026-12-27",
+"supplier": "Kallumakkai",
+"category": "Snacks & ice cream",
+"bill": 1195,
+"paid": 0,
+"due": 1195,
+"bill_no": "8189",
+"verify": "",
+"sheet_name": "Kallumakkai"
+},
+{
+"date": "2026-12-27",
+"supplier": "Petrol / Fruits",
+"category": "Produce & batter",
+"bill": 300,
+"paid": 300,
+"due": 0,
+"bill_no": "",
+"verify": "",
+"sheet_name": "Petrol / Fruits"
 }
 ],
 "due_payments": [
@@ -17224,20 +19095,116 @@
 "supplier": "Kallumakkai",
 "amount": 1143,
 "notes": "Payment against earlier kallumakkai due (2025 paid: 882 today + 1143 old due)"
+},
+{
+"date": "2026-12-21",
+"supplier": "Samoosa",
+"amount": 220,
+"notes": "Payment against earlier samoosa due (440 paid: 220 today + 220 old due)"
+},
+{
+"date": "2026-12-21",
+"supplier": "Fish / Water",
+"amount": 470,
+"notes": "Payment against earlier fish / water due (800 paid: 330 today + 470 old due)"
+},
+{
+"date": "2026-12-21",
+"supplier": "Milk",
+"amount": 240,
+"notes": "Payment against earlier milk due (1020 paid: 780 today + 240 old due)"
+},
+{
+"date": "2026-12-22",
+"supplier": "Vegetable",
+"amount": 1352,
+"notes": "Payment against earlier vegetable due (2000 paid: 648 today + 1352 old due)"
+},
+{
+"date": "2026-12-22",
+"supplier": "Gas",
+"amount": 2580,
+"notes": "Payment against earlier gas due (5160 paid: 2580 today + 2580 old due)"
+},
+{
+"date": "2026-12-22",
+"supplier": "Beef",
+"amount": 1520,
+"notes": "Payment against earlier beef due (2600 paid: 1080 today + 1520 old due)"
+},
+{
+"date": "2026-12-23",
+"supplier": "Samoosa",
+"amount": 220,
+"notes": "Payment against earlier samoosa due (440 paid: 220 today + 220 old due)"
+},
+{
+"date": "2026-12-23",
+"supplier": "Milk",
+"amount": 150,
+"notes": "Payment against earlier milk due (930 paid: 780 today + 150 old due)"
+},
+{
+"date": "2026-12-23",
+"supplier": "Snack",
+"amount": 1460,
+"notes": "Payment against earlier snack due (2410 paid: 950 today + 1460 old due)"
+},
+{
+"date": "2026-12-23",
+"supplier": "Beef",
+"amount": 2020,
+"notes": "Payment against earlier beef due (3100 paid: 1080 today + 2020 old due)"
+},
+{
+"date": "2026-12-26",
+"supplier": "Milk",
+"amount": 150,
+"notes": "Payment against earlier milk due (930 paid: 780 today + 150 old due)"
+},
+{
+"date": "2026-12-26",
+"supplier": "Vegetable",
+"amount": 1308,
+"notes": "Payment against earlier vegetable due (2343 paid: 1035 today + 1308 old due)"
+},
+{
+"date": "2026-12-26",
+"supplier": "Snack",
+"amount": 1310,
+"notes": "Payment against earlier snack due (2170 paid: 860 today + 1310 old due)"
+},
+{
+"date": "2026-12-26",
+"supplier": "Kallumakkai",
+"amount": 884,
+"notes": "Payment against earlier kallumakkai due (2079 paid: 1195 today + 884 old due)"
+},
+{
+"date": "2026-12-27",
+"supplier": "Samoosa",
+"amount": 220,
+"notes": "Payment against earlier samoosa due (440 paid: 220 today + 220 old due)"
+},
+{
+"date": "2026-12-27",
+"supplier": "Fish / Water",
+"amount": 450,
+"notes": "Payment against earlier fish / water due (1090 paid: 640 today + 450 old due)"
 }
 ],
-"grand_due": 59580,
+"grand_due": 64030,
 "supplier_due": {
-"Samoosa": 875,
-"Fish / Water": 1560,
-"Milk": 1020,
-"Vegetable": 8142,
-"Chicken": 14666,
-"Snack": 6261,
-"Kallumakkai": 3776,
-"Gas": 7710,
+"Samoosa": 655,
+"Fish / Water": 640,
+"Milk": 1450,
+"Vegetable": 7142,
+"Chicken": 17715,
+"Snack": 7839,
+"Kallumakkai": 8189,
+"Gas": 5130,
 "Banana / Ice cream": 3640,
-"Beef": 11930
+"Beef": 11630
 },
 "warnings": [
 "2026-11-20: Banana / Ice cream paid 80 more than owed, held as a supplier credit",
@@ -17251,7 +19218,9 @@
 "14 Dec: estimated funding gap, calculated closing cash -4,659. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
 "15 Dec: estimated funding gap, calculated closing cash -1,750. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
 "16 Dec: estimated funding gap, calculated closing cash -4,280. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
-"17 Dec: estimated funding gap, calculated closing cash -4,164. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation."
+"17 Dec: estimated funding gap, calculated closing cash -4,164. Not verified physical cash. Verify additional funding or unrecorded cash movements. No owner advance created without confirmation.",
+"21 Dec: sales exception, total 12,890 used, sections add to 11,820. Owner instructed to use the handwritten total; sections (3670 + 1210 + 6940) left as written. 1070 section-to-total difference is an owner-approved exception.",
+"27 Dec: sales exception, total 12,850 used, sections add to 0. Sales sections not written on the sheet; total 12850 used."
 ],
 "unverified": []
 },
